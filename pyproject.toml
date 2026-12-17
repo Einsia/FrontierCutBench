@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "frontiercutbench"
+version = "1.0.0"
+description = "FrontierCutBench: Benchmarking AI Agents for Professional Video Editing and Creation"
+readme = "README.md"
+requires-python = ">=3.11"
+license = {text = "Apache-2.0"}
+dependencies = [
+    "av>=12.0",
+    "numpy>=1.26",
+    "scipy>=1.11",
+    "opencv-python-headless>=4.9",
+    "Pillow>=10.0",
+    "requests>=2.31",
+    "pymupdf>=1.24",
+    "librosa>=0.10",
+    "soundfile>=0.12",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0", "ruff>=0.6"]
+
+[project.scripts]
+frontiercutbench = "frontiercutbench.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["frontiercutbench*"]

@@ -1,0 +1,4105 @@
+{
+  "benchmark": "FrontierCutBench",
+  "release_version": "1.0.0",
+  "format": "harbor-1.4",
+  "languages": [
+    "en",
+    "zh"
+  ],
+  "total_tasks_per_language": 225,
+  "families": {
+    "P01": 30,
+    "P02": 30,
+    "P03": 30,
+    "P04": 30,
+    "P05": 30,
+    "P06": 30,
+    "P07": 15,
+    "P08": 15,
+    "P09": 15
+  },
+  "tasks": [
+    {
+      "task_id": "P01-0001",
+      "family": "P01",
+      "level": "L1",
+      "title_en": "Basketball Live-Ball Made Shots Around the Rim",
+      "title_zh": "篮球篮下活球命中",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "source.mp4"
+      ],
+      "input_bytes": 911438592,
+      "paths": {
+        "en": "tasks/en/P01-0001",
+        "zh": "tasks/zh/P01-0001"
+      }
+    },
+    {
+      "task_id": "P01-0002",
+      "family": "P01",
+      "level": "L1",
+      "title_en": "Live-Ball Steals Resulting in Possession Changes",
+      "title_zh": "活球抢断引发球权转换",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "source.mp4"
+      ],
+      "input_bytes": 1363905896,
+      "paths": {
+        "en": "tasks/en/P01-0002",
+        "zh": "tasks/zh/P01-0002"
+      }
+    },
+    {
+      "task_id": "P01-0003",
+      "family": "P01",
+      "level": "L1",
+      "title_en": "Soccer Corner Kicks Leading to Penalty-Box Contests",
+      "title_zh": "足球角球引发禁区争抢",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "source.mp4"
+      ],
+      "input_bytes": 971442913,
+      "paths": {
+        "en": "tasks/en/P01-0003",
+        "zh": "tasks/zh/P01-0003"
+      }
+    },
+    {
+      "task_id": "P01-0004",
+      "family": "P01",
+      "level": "L1",
+      "title_en": "Free-Throw Attempts and Rulings",
+      "title_zh": "罚球出手及判定",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "source.mp4"
+      ],
+      "input_bytes": 1227938013,
+      "paths": {
+        "en": "tasks/en/P01-0004",
+        "zh": "tasks/zh/P01-0004"
+      }
+    },
+    {
+      "task_id": "P01-0005",
+      "family": "P01",
+      "level": "L1",
+      "title_en": "Defensive Rebounds After Missed Shots",
+      "title_zh": "投失后的防守篮板",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "source.mp4"
+      ],
+      "input_bytes": 786843935,
+      "paths": {
+        "en": "tasks/en/P01-0005",
+        "zh": "tasks/zh/P01-0005"
+      }
+    },
+    {
+      "task_id": "P01-0006",
+      "family": "P01",
+      "level": "L1",
+      "title_en": "Basketball Clutch Late-Game Field Goals",
+      "title_zh": "篮球终场关键运动战得分",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "source.mp4"
+      ],
+      "input_bytes": 948153357,
+      "paths": {
+        "en": "tasks/en/P01-0006",
+        "zh": "tasks/zh/P01-0006"
+      }
+    },
+    {
+      "task_id": "P01-0007",
+      "family": "P01",
+      "level": "L1",
+      "title_en": "Formal Stage Entrances and Exits",
+      "title_zh": "舞台正式登台与退场",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "source.mp4"
+      ],
+      "input_bytes": 385235032,
+      "paths": {
+        "en": "tasks/en/P01-0007",
+        "zh": "tasks/zh/P01-0007"
+      }
+    },
+    {
+      "task_id": "P01-0008",
+      "family": "P01",
+      "level": "L1",
+      "title_en": "Live Singing of a Specific Singer",
+      "title_zh": "指定歌手的现场演唱",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "source.mp4"
+      ],
+      "input_bytes": 563059499,
+      "paths": {
+        "en": "tasks/en/P01-0008",
+        "zh": "tasks/zh/P01-0008"
+      }
+    },
+    {
+      "task_id": "P01-0009",
+      "family": "P01",
+      "level": "L1",
+      "title_en": "Panel Discussion Speaker Handoffs",
+      "title_zh": "座谈发言交接",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "source.mp4"
+      ],
+      "input_bytes": 394106587,
+      "paths": {
+        "en": "tasks/en/P01-0009",
+        "zh": "tasks/zh/P01-0009"
+      }
+    },
+    {
+      "task_id": "P01-0010",
+      "family": "P01",
+      "level": "L1",
+      "title_en": "Closing Ceremony Host Handover and Greetings",
+      "title_zh": "闭幕主办方交接与致意",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "source.mp4"
+      ],
+      "input_bytes": 160575241,
+      "paths": {
+        "en": "tasks/en/P01-0010",
+        "zh": "tasks/zh/P01-0010"
+      }
+    },
+    {
+      "task_id": "P01-0011",
+      "family": "P01",
+      "level": "L1",
+      "title_en": "On-Stage Award or Certificate Handover",
+      "title_zh": "舞台奖品或证书交接",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "source.mp4"
+      ],
+      "input_bytes": 585831322,
+      "paths": {
+        "en": "tasks/en/P01-0011",
+        "zh": "tasks/zh/P01-0011"
+      }
+    },
+    {
+      "task_id": "P01-0012",
+      "family": "P01",
+      "level": "L1",
+      "title_en": "Clarinet Playing Starts and Stops",
+      "title_zh": "单簧管演奏起奏与止奏",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "source.mp4"
+      ],
+      "input_bytes": 467559732,
+      "paths": {
+        "en": "tasks/en/P01-0012",
+        "zh": "tasks/zh/P01-0012"
+      }
+    },
+    {
+      "task_id": "P01-0013",
+      "family": "P01",
+      "level": "L1",
+      "title_en": "Waves Lecture Blackboard Derivation Writing",
+      "title_zh": "波动课黑板推导落笔",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "source.mp4"
+      ],
+      "input_bytes": 440687034,
+      "paths": {
+        "en": "tasks/en/P01-0013",
+        "zh": "tasks/zh/P01-0013"
+      }
+    },
+    {
+      "task_id": "P01-0014",
+      "family": "P01",
+      "level": "L1",
+      "title_en": "Displacement and Angular Frequency Symbols on the Board",
+      "title_zh": "板书中的位移和角频率符号",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "source.mp4"
+      ],
+      "input_bytes": 337285304,
+      "paths": {
+        "en": "tasks/en/P01-0014",
+        "zh": "tasks/zh/P01-0014"
+      }
+    },
+    {
+      "task_id": "P01-0015",
+      "family": "P01",
+      "level": "L1",
+      "title_en": "Live Podium Apparatus Operation",
+      "title_zh": "讲台现场装置操作",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "source.mp4"
+      ],
+      "input_bytes": 224719778,
+      "paths": {
+        "en": "tasks/en/P01-0015",
+        "zh": "tasks/zh/P01-0015"
+      }
+    },
+    {
+      "task_id": "P01-0016",
+      "family": "P01",
+      "level": "L1",
+      "title_en": "Board Derivation Moments in a Vibrations Lecture",
+      "title_zh": "振动课程的板书推导节点",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "source.mp4"
+      ],
+      "input_bytes": 175538777,
+      "paths": {
+        "en": "tasks/en/P01-0016",
+        "zh": "tasks/zh/P01-0016"
+      }
+    },
+    {
+      "task_id": "P01-0017",
+      "family": "P01",
+      "level": "L1",
+      "title_en": "Pointing Out and Explaining Blackboard Formulas or Diagrams",
+      "title_zh": "点名讲解黑板公式或图形",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "source.mp4"
+      ],
+      "input_bytes": 233237441,
+      "paths": {
+        "en": "tasks/en/P01-0017",
+        "zh": "tasks/zh/P01-0017"
+      }
+    },
+    {
+      "task_id": "P01-0018",
+      "family": "P01",
+      "level": "L1",
+      "title_en": "Drawing and Modifying Chalkboard Diagrams",
+      "title_zh": "板书图示的绘制与修改",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "source.mp4"
+      ],
+      "input_bytes": 125424624,
+      "paths": {
+        "en": "tasks/en/P01-0018",
+        "zh": "tasks/zh/P01-0018"
+      }
+    },
+    {
+      "task_id": "P01-0019",
+      "family": "P01",
+      "level": "L1",
+      "title_en": "Market Seafood Pan Flipping and Repositioning",
+      "title_zh": "市场海鲜锅换面与移位",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "source.mp4"
+      ],
+      "input_bytes": 1336114147,
+      "paths": {
+        "en": "tasks/en/P01-0019",
+        "zh": "tasks/zh/P01-0019"
+      }
+    },
+    {
+      "task_id": "P01-0020",
+      "family": "P01",
+      "level": "L1",
+      "title_en": "Forest Picnic Preparation and Open-Fire Handling",
+      "title_zh": "森林野餐制作与火上操作",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "source.mp4"
+      ],
+      "input_bytes": 1866151959,
+      "paths": {
+        "en": "tasks/en/P01-0020",
+        "zh": "tasks/zh/P01-0020"
+      }
+    },
+    {
+      "task_id": "P01-0021",
+      "family": "P01",
+      "level": "L1",
+      "title_en": "Ingredient Container Transfers in a Cooking Demo",
+      "title_zh": "料理演示中的食材容器转移",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "source.mp4"
+      ],
+      "input_bytes": 192560002,
+      "paths": {
+        "en": "tasks/en/P01-0021",
+        "zh": "tasks/zh/P01-0021"
+      }
+    },
+    {
+      "task_id": "P01-0022",
+      "family": "P01",
+      "level": "L1",
+      "title_en": "Stirring and Serving Paella",
+      "title_zh": "海鲜饭翻拌与盛装",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "source.mp4"
+      ],
+      "input_bytes": 1271858073,
+      "paths": {
+        "en": "tasks/en/P01-0022",
+        "zh": "tasks/zh/P01-0022"
+      }
+    },
+    {
+      "task_id": "P01-0023",
+      "family": "P01",
+      "level": "L1",
+      "title_en": "Brewing Measurements and Equipment Controls",
+      "title_zh": "酿造的测量和设备控制",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "source.mp4"
+      ],
+      "input_bytes": 175720372,
+      "paths": {
+        "en": "tasks/en/P01-0023",
+        "zh": "tasks/zh/P01-0023"
+      }
+    },
+    {
+      "task_id": "P01-0024",
+      "family": "P01",
+      "level": "L1",
+      "title_en": "Accessing and Setting Up Gear During a Snow Hike",
+      "title_zh": "雪地徒步中的取用与布置装备",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "source.mp4"
+      ],
+      "input_bytes": 621271180,
+      "paths": {
+        "en": "tasks/en/P01-0024",
+        "zh": "tasks/zh/P01-0024"
+      }
+    },
+    {
+      "task_id": "P01-0025",
+      "family": "P01",
+      "level": "L1",
+      "title_en": "Pedestrians Crossing a Street Intersection",
+      "title_zh": "行人横穿街道路口",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "source.mp4"
+      ],
+      "input_bytes": 1302018948,
+      "paths": {
+        "en": "tasks/en/P01-0025",
+        "zh": "tasks/zh/P01-0025"
+      }
+    },
+    {
+      "task_id": "P01-0026",
+      "family": "P01",
+      "level": "L1",
+      "title_en": "Spatial Entrance Transitions During a London Walk",
+      "title_zh": "伦敦步行中的空间入口转换",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "source.mp4"
+      ],
+      "input_bytes": 1472697471,
+      "paths": {
+        "en": "tasks/en/P01-0026",
+        "zh": "tasks/zh/P01-0026"
+      }
+    },
+    {
+      "task_id": "P01-0027",
+      "family": "P01",
+      "level": "L1",
+      "title_en": "Pedestrians Crossing a Bridge or Riverside Walkway",
+      "title_zh": "行人经过桥面或滨河步道",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "source.mp4"
+      ],
+      "input_bytes": 450358969,
+      "paths": {
+        "en": "tasks/en/P01-0027",
+        "zh": "tasks/zh/P01-0027"
+      }
+    },
+    {
+      "task_id": "P01-0028",
+      "family": "P01",
+      "level": "L1",
+      "title_en": "Approaching Street Food Stalls in Harbin",
+      "title_zh": "哈尔滨街头由远到近的食品摊位",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "source.mp4"
+      ],
+      "input_bytes": 801008000,
+      "paths": {
+        "en": "tasks/en/P01-0028",
+        "zh": "tasks/zh/P01-0028"
+      }
+    },
+    {
+      "task_id": "P01-0029",
+      "family": "P01",
+      "level": "L1",
+      "title_en": "Practical Picnic or Camping Preparation",
+      "title_zh": "野餐或露营的实际准备",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "source.mp4"
+      ],
+      "input_bytes": 1784777025,
+      "paths": {
+        "en": "tasks/en/P01-0029",
+        "zh": "tasks/zh/P01-0029"
+      }
+    },
+    {
+      "task_id": "P01-0030",
+      "family": "P01",
+      "level": "L1",
+      "title_en": "Snowy Trail Entering Exposed Rock Obstacles",
+      "title_zh": "雪地路线进入裸岩障碍",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "source.mp4"
+      ],
+      "input_bytes": 812932699,
+      "paths": {
+        "en": "tasks/en/P01-0030",
+        "zh": "tasks/zh/P01-0030"
+      }
+    },
+    {
+      "task_id": "P02-0001",
+      "family": "P02",
+      "level": "L1",
+      "title_en": "Human Matting",
+      "title_zh": "人物抠像",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "person.mp4"
+      ],
+      "input_bytes": 37432996,
+      "paths": {
+        "en": "tasks/en/P02-0001",
+        "zh": "tasks/zh/P02-0001"
+      }
+    },
+    {
+      "task_id": "P02-0002",
+      "family": "P02",
+      "level": "L1",
+      "title_en": "Human Matting",
+      "title_zh": "人物抠像",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "person.mp4"
+      ],
+      "input_bytes": 9187646,
+      "paths": {
+        "en": "tasks/en/P02-0002",
+        "zh": "tasks/zh/P02-0002"
+      }
+    },
+    {
+      "task_id": "P02-0003",
+      "family": "P02",
+      "level": "L1",
+      "title_en": "Human Matting",
+      "title_zh": "人物抠像",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "person.mp4"
+      ],
+      "input_bytes": 13805944,
+      "paths": {
+        "en": "tasks/en/P02-0003",
+        "zh": "tasks/zh/P02-0003"
+      }
+    },
+    {
+      "task_id": "P02-0004",
+      "family": "P02",
+      "level": "L1",
+      "title_en": "Human Matting",
+      "title_zh": "人物抠像",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "person.mp4"
+      ],
+      "input_bytes": 10869451,
+      "paths": {
+        "en": "tasks/en/P02-0004",
+        "zh": "tasks/zh/P02-0004"
+      }
+    },
+    {
+      "task_id": "P02-0005",
+      "family": "P02",
+      "level": "L1",
+      "title_en": "Human Matting",
+      "title_zh": "人物抠像",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "person.mp4"
+      ],
+      "input_bytes": 11130291,
+      "paths": {
+        "en": "tasks/en/P02-0005",
+        "zh": "tasks/zh/P02-0005"
+      }
+    },
+    {
+      "task_id": "P02-0006",
+      "family": "P02",
+      "level": "L1",
+      "title_en": "Human Matting",
+      "title_zh": "人物抠像",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "person.mp4"
+      ],
+      "input_bytes": 5114287,
+      "paths": {
+        "en": "tasks/en/P02-0006",
+        "zh": "tasks/zh/P02-0006"
+      }
+    },
+    {
+      "task_id": "P02-0007",
+      "family": "P02",
+      "level": "L1",
+      "title_en": "Human Matting",
+      "title_zh": "人物抠像",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "person.mp4"
+      ],
+      "input_bytes": 11270760,
+      "paths": {
+        "en": "tasks/en/P02-0007",
+        "zh": "tasks/zh/P02-0007"
+      }
+    },
+    {
+      "task_id": "P02-0008",
+      "family": "P02",
+      "level": "L1",
+      "title_en": "Human Matting",
+      "title_zh": "人物抠像",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "person.mp4"
+      ],
+      "input_bytes": 9420955,
+      "paths": {
+        "en": "tasks/en/P02-0008",
+        "zh": "tasks/zh/P02-0008"
+      }
+    },
+    {
+      "task_id": "P02-0009",
+      "family": "P02",
+      "level": "L1",
+      "title_en": "Human Matting",
+      "title_zh": "人物抠像",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "person.mp4"
+      ],
+      "input_bytes": 12627291,
+      "paths": {
+        "en": "tasks/en/P02-0009",
+        "zh": "tasks/zh/P02-0009"
+      }
+    },
+    {
+      "task_id": "P02-0010",
+      "family": "P02",
+      "level": "L1",
+      "title_en": "Human Matting",
+      "title_zh": "人物抠像",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "person.mp4"
+      ],
+      "input_bytes": 15995952,
+      "paths": {
+        "en": "tasks/en/P02-0010",
+        "zh": "tasks/zh/P02-0010"
+      }
+    },
+    {
+      "task_id": "P02-0011",
+      "family": "P02",
+      "level": "L1",
+      "title_en": "Human Matting",
+      "title_zh": "人物抠像",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "person.mp4"
+      ],
+      "input_bytes": 20087735,
+      "paths": {
+        "en": "tasks/en/P02-0011",
+        "zh": "tasks/zh/P02-0011"
+      }
+    },
+    {
+      "task_id": "P02-0012",
+      "family": "P02",
+      "level": "L1",
+      "title_en": "Human Matting",
+      "title_zh": "人物抠像",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "person.mp4"
+      ],
+      "input_bytes": 20177012,
+      "paths": {
+        "en": "tasks/en/P02-0012",
+        "zh": "tasks/zh/P02-0012"
+      }
+    },
+    {
+      "task_id": "P02-0013",
+      "family": "P02",
+      "level": "L1",
+      "title_en": "Human Matting",
+      "title_zh": "人物抠像",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "person.mp4"
+      ],
+      "input_bytes": 4108291,
+      "paths": {
+        "en": "tasks/en/P02-0013",
+        "zh": "tasks/zh/P02-0013"
+      }
+    },
+    {
+      "task_id": "P02-0014",
+      "family": "P02",
+      "level": "L1",
+      "title_en": "Human Matting",
+      "title_zh": "人物抠像",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "person.mp4"
+      ],
+      "input_bytes": 4438755,
+      "paths": {
+        "en": "tasks/en/P02-0014",
+        "zh": "tasks/zh/P02-0014"
+      }
+    },
+    {
+      "task_id": "P02-0015",
+      "family": "P02",
+      "level": "L1",
+      "title_en": "Human Matting",
+      "title_zh": "人物抠像",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "person.mp4"
+      ],
+      "input_bytes": 5131248,
+      "paths": {
+        "en": "tasks/en/P02-0015",
+        "zh": "tasks/zh/P02-0015"
+      }
+    },
+    {
+      "task_id": "P02-0016",
+      "family": "P02",
+      "level": "L1",
+      "title_en": "Human Matting",
+      "title_zh": "人物抠像",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "person.mp4"
+      ],
+      "input_bytes": 4655752,
+      "paths": {
+        "en": "tasks/en/P02-0016",
+        "zh": "tasks/zh/P02-0016"
+      }
+    },
+    {
+      "task_id": "P02-0017",
+      "family": "P02",
+      "level": "L1",
+      "title_en": "Human Matting",
+      "title_zh": "人物抠像",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "person.mp4"
+      ],
+      "input_bytes": 7197492,
+      "paths": {
+        "en": "tasks/en/P02-0017",
+        "zh": "tasks/zh/P02-0017"
+      }
+    },
+    {
+      "task_id": "P02-0018",
+      "family": "P02",
+      "level": "L1",
+      "title_en": "Human Matting",
+      "title_zh": "人物抠像",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "person.mp4"
+      ],
+      "input_bytes": 7403801,
+      "paths": {
+        "en": "tasks/en/P02-0018",
+        "zh": "tasks/zh/P02-0018"
+      }
+    },
+    {
+      "task_id": "P02-0019",
+      "family": "P02",
+      "level": "L1",
+      "title_en": "Human Matting",
+      "title_zh": "人物抠像",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "person.mp4"
+      ],
+      "input_bytes": 2639399,
+      "paths": {
+        "en": "tasks/en/P02-0019",
+        "zh": "tasks/zh/P02-0019"
+      }
+    },
+    {
+      "task_id": "P02-0020",
+      "family": "P02",
+      "level": "L1",
+      "title_en": "Human Matting",
+      "title_zh": "人物抠像",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "person.mp4"
+      ],
+      "input_bytes": 20585135,
+      "paths": {
+        "en": "tasks/en/P02-0020",
+        "zh": "tasks/zh/P02-0020"
+      }
+    },
+    {
+      "task_id": "P02-0021",
+      "family": "P02",
+      "level": "L1",
+      "title_en": "Human Matting",
+      "title_zh": "人物抠像",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "person.mp4"
+      ],
+      "input_bytes": 9924826,
+      "paths": {
+        "en": "tasks/en/P02-0021",
+        "zh": "tasks/zh/P02-0021"
+      }
+    },
+    {
+      "task_id": "P02-0022",
+      "family": "P02",
+      "level": "L1",
+      "title_en": "Human Matting",
+      "title_zh": "人物抠像",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "person.mp4"
+      ],
+      "input_bytes": 38580402,
+      "paths": {
+        "en": "tasks/en/P02-0022",
+        "zh": "tasks/zh/P02-0022"
+      }
+    },
+    {
+      "task_id": "P02-0023",
+      "family": "P02",
+      "level": "L1",
+      "title_en": "Human Matting",
+      "title_zh": "人物抠像",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "person.mp4"
+      ],
+      "input_bytes": 14851736,
+      "paths": {
+        "en": "tasks/en/P02-0023",
+        "zh": "tasks/zh/P02-0023"
+      }
+    },
+    {
+      "task_id": "P02-0024",
+      "family": "P02",
+      "level": "L1",
+      "title_en": "Human Matting",
+      "title_zh": "人物抠像",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "person.mp4"
+      ],
+      "input_bytes": 29503115,
+      "paths": {
+        "en": "tasks/en/P02-0024",
+        "zh": "tasks/zh/P02-0024"
+      }
+    },
+    {
+      "task_id": "P02-0025",
+      "family": "P02",
+      "level": "L1",
+      "title_en": "Human Matting",
+      "title_zh": "人物抠像",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "person.mp4"
+      ],
+      "input_bytes": 28212553,
+      "paths": {
+        "en": "tasks/en/P02-0025",
+        "zh": "tasks/zh/P02-0025"
+      }
+    },
+    {
+      "task_id": "P02-0026",
+      "family": "P02",
+      "level": "L1",
+      "title_en": "Human Matting",
+      "title_zh": "人物抠像",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "person.mp4"
+      ],
+      "input_bytes": 21455045,
+      "paths": {
+        "en": "tasks/en/P02-0026",
+        "zh": "tasks/zh/P02-0026"
+      }
+    },
+    {
+      "task_id": "P02-0027",
+      "family": "P02",
+      "level": "L1",
+      "title_en": "Human Matting",
+      "title_zh": "人物抠像",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "person.mp4"
+      ],
+      "input_bytes": 55348625,
+      "paths": {
+        "en": "tasks/en/P02-0027",
+        "zh": "tasks/zh/P02-0027"
+      }
+    },
+    {
+      "task_id": "P02-0028",
+      "family": "P02",
+      "level": "L1",
+      "title_en": "Human Matting",
+      "title_zh": "人物抠像",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "person.mp4"
+      ],
+      "input_bytes": 31606471,
+      "paths": {
+        "en": "tasks/en/P02-0028",
+        "zh": "tasks/zh/P02-0028"
+      }
+    },
+    {
+      "task_id": "P02-0029",
+      "family": "P02",
+      "level": "L1",
+      "title_en": "Human Matting",
+      "title_zh": "人物抠像",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "person.mp4"
+      ],
+      "input_bytes": 26831989,
+      "paths": {
+        "en": "tasks/en/P02-0029",
+        "zh": "tasks/zh/P02-0029"
+      }
+    },
+    {
+      "task_id": "P02-0030",
+      "family": "P02",
+      "level": "L1",
+      "title_en": "Human Matting",
+      "title_zh": "人物抠像",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "person.mp4"
+      ],
+      "input_bytes": 48049113,
+      "paths": {
+        "en": "tasks/en/P02-0030",
+        "zh": "tasks/zh/P02-0030"
+      }
+    },
+    {
+      "task_id": "P03-0001",
+      "family": "P03",
+      "level": "L1",
+      "title_en": "Video Restoration",
+      "title_zh": "局部视频修复",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "damaged.mp4"
+      ],
+      "input_bytes": 62762592,
+      "paths": {
+        "en": "tasks/en/P03-0001",
+        "zh": "tasks/zh/P03-0001"
+      }
+    },
+    {
+      "task_id": "P03-0002",
+      "family": "P03",
+      "level": "L1",
+      "title_en": "Video Restoration",
+      "title_zh": "局部视频修复",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "damaged.mp4"
+      ],
+      "input_bytes": 47913102,
+      "paths": {
+        "en": "tasks/en/P03-0002",
+        "zh": "tasks/zh/P03-0002"
+      }
+    },
+    {
+      "task_id": "P03-0003",
+      "family": "P03",
+      "level": "L1",
+      "title_en": "Video Restoration",
+      "title_zh": "局部视频修复",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "damaged.mp4"
+      ],
+      "input_bytes": 111398255,
+      "paths": {
+        "en": "tasks/en/P03-0003",
+        "zh": "tasks/zh/P03-0003"
+      }
+    },
+    {
+      "task_id": "P03-0004",
+      "family": "P03",
+      "level": "L1",
+      "title_en": "Video Restoration",
+      "title_zh": "局部视频修复",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "damaged.mp4"
+      ],
+      "input_bytes": 111687177,
+      "paths": {
+        "en": "tasks/en/P03-0004",
+        "zh": "tasks/zh/P03-0004"
+      }
+    },
+    {
+      "task_id": "P03-0005",
+      "family": "P03",
+      "level": "L1",
+      "title_en": "Video Restoration",
+      "title_zh": "局部视频修复",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "damaged.mp4"
+      ],
+      "input_bytes": 91642579,
+      "paths": {
+        "en": "tasks/en/P03-0005",
+        "zh": "tasks/zh/P03-0005"
+      }
+    },
+    {
+      "task_id": "P03-0006",
+      "family": "P03",
+      "level": "L1",
+      "title_en": "Video Restoration",
+      "title_zh": "局部视频修复",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "damaged.mp4"
+      ],
+      "input_bytes": 17737739,
+      "paths": {
+        "en": "tasks/en/P03-0006",
+        "zh": "tasks/zh/P03-0006"
+      }
+    },
+    {
+      "task_id": "P03-0007",
+      "family": "P03",
+      "level": "L1",
+      "title_en": "Video Restoration",
+      "title_zh": "局部视频修复",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "damaged.mp4"
+      ],
+      "input_bytes": 227858992,
+      "paths": {
+        "en": "tasks/en/P03-0007",
+        "zh": "tasks/zh/P03-0007"
+      }
+    },
+    {
+      "task_id": "P03-0008",
+      "family": "P03",
+      "level": "L1",
+      "title_en": "Video Restoration",
+      "title_zh": "局部视频修复",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "damaged.mp4"
+      ],
+      "input_bytes": 108624886,
+      "paths": {
+        "en": "tasks/en/P03-0008",
+        "zh": "tasks/zh/P03-0008"
+      }
+    },
+    {
+      "task_id": "P03-0009",
+      "family": "P03",
+      "level": "L1",
+      "title_en": "Video Restoration",
+      "title_zh": "局部视频修复",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "damaged.mp4"
+      ],
+      "input_bytes": 56885127,
+      "paths": {
+        "en": "tasks/en/P03-0009",
+        "zh": "tasks/zh/P03-0009"
+      }
+    },
+    {
+      "task_id": "P03-0010",
+      "family": "P03",
+      "level": "L1",
+      "title_en": "Video Restoration",
+      "title_zh": "局部视频修复",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "damaged.mp4"
+      ],
+      "input_bytes": 31900200,
+      "paths": {
+        "en": "tasks/en/P03-0010",
+        "zh": "tasks/zh/P03-0010"
+      }
+    },
+    {
+      "task_id": "P03-0011",
+      "family": "P03",
+      "level": "L1",
+      "title_en": "Video Restoration",
+      "title_zh": "局部视频修复",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "damaged.mp4"
+      ],
+      "input_bytes": 116395187,
+      "paths": {
+        "en": "tasks/en/P03-0011",
+        "zh": "tasks/zh/P03-0011"
+      }
+    },
+    {
+      "task_id": "P03-0012",
+      "family": "P03",
+      "level": "L1",
+      "title_en": "Video Restoration",
+      "title_zh": "局部视频修复",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "damaged.mp4"
+      ],
+      "input_bytes": 105413658,
+      "paths": {
+        "en": "tasks/en/P03-0012",
+        "zh": "tasks/zh/P03-0012"
+      }
+    },
+    {
+      "task_id": "P03-0013",
+      "family": "P03",
+      "level": "L1",
+      "title_en": "Video Restoration",
+      "title_zh": "局部视频修复",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "damaged.mp4"
+      ],
+      "input_bytes": 102187686,
+      "paths": {
+        "en": "tasks/en/P03-0013",
+        "zh": "tasks/zh/P03-0013"
+      }
+    },
+    {
+      "task_id": "P03-0014",
+      "family": "P03",
+      "level": "L1",
+      "title_en": "Video Restoration",
+      "title_zh": "局部视频修复",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "damaged.mp4"
+      ],
+      "input_bytes": 95454809,
+      "paths": {
+        "en": "tasks/en/P03-0014",
+        "zh": "tasks/zh/P03-0014"
+      }
+    },
+    {
+      "task_id": "P03-0015",
+      "family": "P03",
+      "level": "L1",
+      "title_en": "Video Restoration",
+      "title_zh": "局部视频修复",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "damaged.mp4"
+      ],
+      "input_bytes": 85367870,
+      "paths": {
+        "en": "tasks/en/P03-0015",
+        "zh": "tasks/zh/P03-0015"
+      }
+    },
+    {
+      "task_id": "P03-0016",
+      "family": "P03",
+      "level": "L1",
+      "title_en": "Video Restoration",
+      "title_zh": "局部视频修复",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "damaged.mp4"
+      ],
+      "input_bytes": 66397266,
+      "paths": {
+        "en": "tasks/en/P03-0016",
+        "zh": "tasks/zh/P03-0016"
+      }
+    },
+    {
+      "task_id": "P03-0017",
+      "family": "P03",
+      "level": "L1",
+      "title_en": "Video Restoration",
+      "title_zh": "局部视频修复",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "damaged.mp4"
+      ],
+      "input_bytes": 80979186,
+      "paths": {
+        "en": "tasks/en/P03-0017",
+        "zh": "tasks/zh/P03-0017"
+      }
+    },
+    {
+      "task_id": "P03-0018",
+      "family": "P03",
+      "level": "L1",
+      "title_en": "Video Restoration",
+      "title_zh": "局部视频修复",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "damaged.mp4"
+      ],
+      "input_bytes": 134886856,
+      "paths": {
+        "en": "tasks/en/P03-0018",
+        "zh": "tasks/zh/P03-0018"
+      }
+    },
+    {
+      "task_id": "P03-0019",
+      "family": "P03",
+      "level": "L1",
+      "title_en": "Video Restoration",
+      "title_zh": "局部视频修复",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "damaged.mp4"
+      ],
+      "input_bytes": 86611304,
+      "paths": {
+        "en": "tasks/en/P03-0019",
+        "zh": "tasks/zh/P03-0019"
+      }
+    },
+    {
+      "task_id": "P03-0020",
+      "family": "P03",
+      "level": "L1",
+      "title_en": "Video Restoration",
+      "title_zh": "局部视频修复",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "damaged.mp4"
+      ],
+      "input_bytes": 111440428,
+      "paths": {
+        "en": "tasks/en/P03-0020",
+        "zh": "tasks/zh/P03-0020"
+      }
+    },
+    {
+      "task_id": "P03-0021",
+      "family": "P03",
+      "level": "L1",
+      "title_en": "Video Restoration",
+      "title_zh": "局部视频修复",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "damaged.mp4"
+      ],
+      "input_bytes": 41713826,
+      "paths": {
+        "en": "tasks/en/P03-0021",
+        "zh": "tasks/zh/P03-0021"
+      }
+    },
+    {
+      "task_id": "P03-0022",
+      "family": "P03",
+      "level": "L1",
+      "title_en": "Video Restoration",
+      "title_zh": "局部视频修复",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "damaged.mp4"
+      ],
+      "input_bytes": 174820034,
+      "paths": {
+        "en": "tasks/en/P03-0022",
+        "zh": "tasks/zh/P03-0022"
+      }
+    },
+    {
+      "task_id": "P03-0023",
+      "family": "P03",
+      "level": "L1",
+      "title_en": "Video Restoration",
+      "title_zh": "局部视频修复",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "damaged.mp4"
+      ],
+      "input_bytes": 109413243,
+      "paths": {
+        "en": "tasks/en/P03-0023",
+        "zh": "tasks/zh/P03-0023"
+      }
+    },
+    {
+      "task_id": "P03-0024",
+      "family": "P03",
+      "level": "L1",
+      "title_en": "Video Restoration",
+      "title_zh": "局部视频修复",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "damaged.mp4"
+      ],
+      "input_bytes": 213091630,
+      "paths": {
+        "en": "tasks/en/P03-0024",
+        "zh": "tasks/zh/P03-0024"
+      }
+    },
+    {
+      "task_id": "P03-0025",
+      "family": "P03",
+      "level": "L1",
+      "title_en": "Video Restoration",
+      "title_zh": "局部视频修复",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "damaged.mp4"
+      ],
+      "input_bytes": 20851703,
+      "paths": {
+        "en": "tasks/en/P03-0025",
+        "zh": "tasks/zh/P03-0025"
+      }
+    },
+    {
+      "task_id": "P03-0026",
+      "family": "P03",
+      "level": "L1",
+      "title_en": "Video Restoration",
+      "title_zh": "局部视频修复",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "damaged.mp4"
+      ],
+      "input_bytes": 93303457,
+      "paths": {
+        "en": "tasks/en/P03-0026",
+        "zh": "tasks/zh/P03-0026"
+      }
+    },
+    {
+      "task_id": "P03-0027",
+      "family": "P03",
+      "level": "L1",
+      "title_en": "Video Restoration",
+      "title_zh": "局部视频修复",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "damaged.mp4"
+      ],
+      "input_bytes": 20353632,
+      "paths": {
+        "en": "tasks/en/P03-0027",
+        "zh": "tasks/zh/P03-0027"
+      }
+    },
+    {
+      "task_id": "P03-0028",
+      "family": "P03",
+      "level": "L1",
+      "title_en": "Video Restoration",
+      "title_zh": "局部视频修复",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "damaged.mp4"
+      ],
+      "input_bytes": 56208287,
+      "paths": {
+        "en": "tasks/en/P03-0028",
+        "zh": "tasks/zh/P03-0028"
+      }
+    },
+    {
+      "task_id": "P03-0029",
+      "family": "P03",
+      "level": "L1",
+      "title_en": "Video Restoration",
+      "title_zh": "局部视频修复",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "damaged.mp4"
+      ],
+      "input_bytes": 265962744,
+      "paths": {
+        "en": "tasks/en/P03-0029",
+        "zh": "tasks/zh/P03-0029"
+      }
+    },
+    {
+      "task_id": "P03-0030",
+      "family": "P03",
+      "level": "L1",
+      "title_en": "Video Restoration",
+      "title_zh": "局部视频修复",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "damaged.mp4"
+      ],
+      "input_bytes": 46553363,
+      "paths": {
+        "en": "tasks/en/P03-0030",
+        "zh": "tasks/zh/P03-0030"
+      }
+    },
+    {
+      "task_id": "P04-0001",
+      "family": "P04",
+      "level": "L2",
+      "title_en": "Promo Motion Graphics Recreation (Brex Corporate Card Promo)",
+      "title_zh": "宣传动效复刻（Brex Corporate Card Promo）",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "reference.mp4"
+      ],
+      "input_bytes": 13659706,
+      "paths": {
+        "en": "tasks/en/P04-0001",
+        "zh": "tasks/zh/P04-0001"
+      }
+    },
+    {
+      "task_id": "P04-0002",
+      "family": "P04",
+      "level": "L2",
+      "title_en": "Promotional Motion Graphics Recreation (Brex Empower Travel Promo)",
+      "title_zh": "宣传动效复刻（Brex Empower Travel Promo）",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "reference.mp4"
+      ],
+      "input_bytes": 19456322,
+      "paths": {
+        "en": "tasks/en/P04-0002",
+        "zh": "tasks/zh/P04-0002"
+      }
+    },
+    {
+      "task_id": "P04-0003",
+      "family": "P04",
+      "level": "L2",
+      "title_en": "Promotional Motion Graphics Recreation (Ramp Corporate Card Motion)",
+      "title_zh": "宣传动效复刻（Ramp Corporate Card Motion）",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "reference.mp4"
+      ],
+      "input_bytes": 2819889,
+      "paths": {
+        "en": "tasks/en/P04-0003",
+        "zh": "tasks/zh/P04-0003"
+      }
+    },
+    {
+      "task_id": "P04-0004",
+      "family": "P04",
+      "level": "L2",
+      "title_en": "Promotional Motion Graphics Recreation (dbt Fusion Platform Launch)",
+      "title_zh": "宣传动效复刻（dbt Fusion Platform Launch）",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "reference.mp4"
+      ],
+      "input_bytes": 9611445,
+      "paths": {
+        "en": "tasks/en/P04-0004",
+        "zh": "tasks/zh/P04-0004"
+      }
+    },
+    {
+      "task_id": "P04-0005",
+      "family": "P04",
+      "level": "L2",
+      "title_en": "Promotional Motion Graphics Replication (Linear Insights Launch)",
+      "title_zh": "宣传动效复刻（Linear Insights Launch）",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "reference.mp4"
+      ],
+      "input_bytes": 4126689,
+      "paths": {
+        "en": "tasks/en/P04-0005",
+        "zh": "tasks/zh/P04-0005"
+      }
+    },
+    {
+      "task_id": "P04-0006",
+      "family": "P04",
+      "level": "L2",
+      "title_en": "Promotional Motion Graphics Recreation (Datadog Platform Overview)",
+      "title_zh": "宣传动效复刻（Datadog Platform Overview）",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "reference.mp4"
+      ],
+      "input_bytes": 45838099,
+      "paths": {
+        "en": "tasks/en/P04-0006",
+        "zh": "tasks/zh/P04-0006"
+      }
+    },
+    {
+      "task_id": "P04-0007",
+      "family": "P04",
+      "level": "L2",
+      "title_en": "Promotional Motion Graphics Recreation (Datadog Infrastructure Hostmap)",
+      "title_zh": "宣传动效复刻（Datadog Infrastructure Hostmap）",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "reference.mp4"
+      ],
+      "input_bytes": 2979129,
+      "paths": {
+        "en": "tasks/en/P04-0007",
+        "zh": "tasks/zh/P04-0007"
+      }
+    },
+    {
+      "task_id": "P04-0008",
+      "family": "P04",
+      "level": "L2",
+      "title_en": "Promotional Motion Graphics Recreation (Descript Underlord AI Editor)",
+      "title_zh": "宣传动效复刻（Descript Underlord AI Editor）",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "reference.mp4"
+      ],
+      "input_bytes": 3624495,
+      "paths": {
+        "en": "tasks/en/P04-0008",
+        "zh": "tasks/zh/P04-0008"
+      }
+    },
+    {
+      "task_id": "P04-0009",
+      "family": "P04",
+      "level": "L2",
+      "title_en": "Promotional Motion Graphics Recreation (Framer AI Responsive Design)",
+      "title_zh": "宣传动效复刻（Framer AI Responsive Design）",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "reference.mp4"
+      ],
+      "input_bytes": 8186303,
+      "paths": {
+        "en": "tasks/en/P04-0009",
+        "zh": "tasks/zh/P04-0009"
+      }
+    },
+    {
+      "task_id": "P04-0010",
+      "family": "P04",
+      "level": "L2",
+      "title_en": "Promotional Motion Graphics Recreation (Webflow CMS Interactions)",
+      "title_zh": "宣传动效复刻（Webflow CMS Interactions）",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "reference.mp4"
+      ],
+      "input_bytes": 6753190,
+      "paths": {
+        "en": "tasks/en/P04-0010",
+        "zh": "tasks/zh/P04-0010"
+      }
+    },
+    {
+      "task_id": "P04-0011",
+      "family": "P04",
+      "level": "L2",
+      "title_en": "Promo Motion Graphics Recreation (Pitch AI Presentations Promo)",
+      "title_zh": "宣传动效复刻（Pitch AI Presentations Promo）",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "reference.mp4"
+      ],
+      "input_bytes": 9048723,
+      "paths": {
+        "en": "tasks/en/P04-0011",
+        "zh": "tasks/zh/P04-0011"
+      }
+    },
+    {
+      "task_id": "P04-0012",
+      "family": "P04",
+      "level": "L2",
+      "title_en": "Promotional Motion Graphics Recreation (Pitch x HubSpot Integration)",
+      "title_zh": "宣传动效复刻（Pitch x HubSpot Integration）",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "reference.mp4"
+      ],
+      "input_bytes": 2407578,
+      "paths": {
+        "en": "tasks/en/P04-0012",
+        "zh": "tasks/zh/P04-0012"
+      }
+    },
+    {
+      "task_id": "P04-0013",
+      "family": "P04",
+      "level": "L2",
+      "title_en": "Promotional Motion Graphics Recreation (Rive Interactive Mobile Apps)",
+      "title_zh": "宣传动效复刻（Rive Interactive Mobile Apps）",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "reference.mp4"
+      ],
+      "input_bytes": 5288697,
+      "paths": {
+        "en": "tasks/en/P04-0013",
+        "zh": "tasks/zh/P04-0013"
+      }
+    },
+    {
+      "task_id": "P04-0014",
+      "family": "P04",
+      "level": "L2",
+      "title_en": "Promotional Motion Graphics Recreation (Rive Gamified Streak App)",
+      "title_zh": "宣传动效复刻（Rive Gamified Streak App）",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "reference.mp4"
+      ],
+      "input_bytes": 2459496,
+      "paths": {
+        "en": "tasks/en/P04-0014",
+        "zh": "tasks/zh/P04-0014"
+      }
+    },
+    {
+      "task_id": "P04-0015",
+      "family": "P04",
+      "level": "L2",
+      "title_en": "Promotional Motion Graphics Recreation (Airtable AI App Builder)",
+      "title_zh": "宣传动效复刻（Airtable AI App Builder）",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "reference.mp4"
+      ],
+      "input_bytes": 5653010,
+      "paths": {
+        "en": "tasks/en/P04-0015",
+        "zh": "tasks/zh/P04-0015"
+      }
+    },
+    {
+      "task_id": "P04-0016",
+      "family": "P04",
+      "level": "L2",
+      "title_en": "Promotional Motion Graphics Replication (Atlassian Loom AI Launch)",
+      "title_zh": "宣传动效复刻（Atlassian Loom AI Launch）",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "reference.mp4"
+      ],
+      "input_bytes": 7519702,
+      "paths": {
+        "en": "tasks/en/P04-0016",
+        "zh": "tasks/zh/P04-0016"
+      }
+    },
+    {
+      "task_id": "P04-0017",
+      "family": "P04",
+      "level": "L2",
+      "title_en": "Promotional Motion Graphics Recreation (Atlassian Confluence AI)",
+      "title_zh": "宣传动效复刻（Atlassian Confluence AI）",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "reference.mp4"
+      ],
+      "input_bytes": 7124206,
+      "paths": {
+        "en": "tasks/en/P04-0017",
+        "zh": "tasks/zh/P04-0017"
+      }
+    },
+    {
+      "task_id": "P04-0018",
+      "family": "P04",
+      "level": "L2",
+      "title_en": "Promotional Motion Graphics Recreation (Atlassian Jira Triage Agent)",
+      "title_zh": "宣传动效复刻（Atlassian Jira Triage Agent）",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "reference.mp4"
+      ],
+      "input_bytes": 8622085,
+      "paths": {
+        "en": "tasks/en/P04-0018",
+        "zh": "tasks/zh/P04-0018"
+      }
+    },
+    {
+      "task_id": "P04-0019",
+      "family": "P04",
+      "level": "L2",
+      "title_en": "Promotional Motion Graphics Recreation (Atlassian Jira Kinetic Reel)",
+      "title_zh": "宣传动效复刻（Atlassian Jira Kinetic Reel）",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "reference.mp4"
+      ],
+      "input_bytes": 4898368,
+      "paths": {
+        "en": "tasks/en/P04-0019",
+        "zh": "tasks/zh/P04-0019"
+      }
+    },
+    {
+      "task_id": "P04-0020",
+      "family": "P04",
+      "level": "L2",
+      "title_en": "Promo Motion Graphics Recreation (Zapier AI Workflows Promo)",
+      "title_zh": "宣传动效复刻（Zapier AI Workflows Promo）",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "reference.mp4"
+      ],
+      "input_bytes": 5555733,
+      "paths": {
+        "en": "tasks/en/P04-0020",
+        "zh": "tasks/zh/P04-0020"
+      }
+    },
+    {
+      "task_id": "P04-0021",
+      "family": "P04",
+      "level": "L2",
+      "title_en": "Promotional Motion Graphics Recreation (Zapier Analytics Charts)",
+      "title_zh": "宣传动效复刻（Zapier Analytics Charts）",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "reference.mp4"
+      ],
+      "input_bytes": 2784719,
+      "paths": {
+        "en": "tasks/en/P04-0021",
+        "zh": "tasks/zh/P04-0021"
+      }
+    },
+    {
+      "task_id": "P04-0022",
+      "family": "P04",
+      "level": "L2",
+      "title_en": "Promotional Motion Graphics Recreation (Monday CRM Deal Pipeline)",
+      "title_zh": "宣传动效复刻（Monday CRM Deal Pipeline）",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "reference.mp4"
+      ],
+      "input_bytes": 2231180,
+      "paths": {
+        "en": "tasks/en/P04-0022",
+        "zh": "tasks/zh/P04-0022"
+      }
+    },
+    {
+      "task_id": "P04-0023",
+      "family": "P04",
+      "level": "L2",
+      "title_en": "Promotional Motion Graphics Recreation (Monday AI Agents Board)",
+      "title_zh": "宣传动效复刻（Monday AI Agents Board）",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "reference.mp4"
+      ],
+      "input_bytes": 4472003,
+      "paths": {
+        "en": "tasks/en/P04-0023",
+        "zh": "tasks/zh/P04-0023"
+      }
+    },
+    {
+      "task_id": "P04-0024",
+      "family": "P04",
+      "level": "L2",
+      "title_en": "Promo Motion Graphics Recreation (Coda Docs & Spreadsheets)",
+      "title_zh": "宣传动效复刻（Coda Docs & Spreadsheets）",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "reference.mp4"
+      ],
+      "input_bytes": 722235,
+      "paths": {
+        "en": "tasks/en/P04-0024",
+        "zh": "tasks/zh/P04-0024"
+      }
+    },
+    {
+      "task_id": "P04-0025",
+      "family": "P04",
+      "level": "L2",
+      "title_en": "Promotional Motion Graphics Recreation (Miro AI Flows Canvas)",
+      "title_zh": "宣传动效复刻（Miro AI Flows Canvas）",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "reference.mp4"
+      ],
+      "input_bytes": 10131986,
+      "paths": {
+        "en": "tasks/en/P04-0025",
+        "zh": "tasks/zh/P04-0025"
+      }
+    },
+    {
+      "task_id": "P04-0026",
+      "family": "P04",
+      "level": "L2",
+      "title_en": "Promotional Motion Graphics Replication (Slackbot Revenue Analytics)",
+      "title_zh": "宣传动效复刻（Slackbot Revenue Analytics）",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "reference.mp4"
+      ],
+      "input_bytes": 1277870,
+      "paths": {
+        "en": "tasks/en/P04-0026",
+        "zh": "tasks/zh/P04-0026"
+      }
+    },
+    {
+      "task_id": "P04-0027",
+      "family": "P04",
+      "level": "L2",
+      "title_en": "Promotional Motion Graphics Replication (Illo Geometric Brand Ribbon)",
+      "title_zh": "宣传动效复刻（Illo Geometric Brand Ribbon）",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "reference.mp4"
+      ],
+      "input_bytes": 2361477,
+      "paths": {
+        "en": "tasks/en/P04-0027",
+        "zh": "tasks/zh/P04-0027"
+      }
+    },
+    {
+      "task_id": "P04-0028",
+      "family": "P04",
+      "level": "L2",
+      "title_en": "Promotional Motion Graphics Recreation (Shopify AI Collection Builder)",
+      "title_zh": "宣传动效复刻（Shopify AI Collection Builder）",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "reference.mp4"
+      ],
+      "input_bytes": 4294766,
+      "paths": {
+        "en": "tasks/en/P04-0028",
+        "zh": "tasks/zh/P04-0028"
+      }
+    },
+    {
+      "task_id": "P04-0029",
+      "family": "P04",
+      "level": "L2",
+      "title_en": "Promotional Motion Graphics Recreation (Spotify Discover Kinetic Type)",
+      "title_zh": "宣传动效复刻（Spotify Discover Kinetic Type）",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "reference.mp4"
+      ],
+      "input_bytes": 14959718,
+      "paths": {
+        "en": "tasks/en/P04-0029",
+        "zh": "tasks/zh/P04-0029"
+      }
+    },
+    {
+      "task_id": "P04-0030",
+      "family": "P04",
+      "level": "L2",
+      "title_en": "Promo Motion Graphics Recreation (LinkUTM SaaS Promo · MVP Benchmark)",
+      "title_zh": "宣传动效复刻（LinkUTM SaaS Promo · MVP 基准）",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "reference.mp4"
+      ],
+      "input_bytes": 7866295,
+      "paths": {
+        "en": "tasks/en/P04-0030",
+        "zh": "tasks/zh/P04-0030"
+      }
+    },
+    {
+      "task_id": "P05-0001",
+      "family": "P05",
+      "level": "L2",
+      "title_en": "NHGRI Oral History Collection: Interview with Maynard Olson",
+      "title_zh": "NHGRI 口述历史：Maynard Olson 访谈",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "interview.mp4"
+      ],
+      "input_bytes": 210315471,
+      "paths": {
+        "en": "tasks/en/P05-0001",
+        "zh": "tasks/zh/P05-0001"
+      }
+    },
+    {
+      "task_id": "P05-0002",
+      "family": "P05",
+      "level": "L2",
+      "title_en": "Central Illinois WWII Oral History: Charles Dukes of Georgetown",
+      "title_zh": "伊利诺伊州中部二战口述历史：Charles Dukes 访谈",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "interview.mp4"
+      ],
+      "input_bytes": 223692824,
+      "paths": {
+        "en": "tasks/en/P05-0002",
+        "zh": "tasks/zh/P05-0002"
+      }
+    },
+    {
+      "task_id": "P05-0003",
+      "family": "P05",
+      "level": "L2",
+      "title_en": "Central Illinois WWII Oral History: Wesley Matthews of Mechanicsburg",
+      "title_zh": "伊利诺伊州中部二战口述历史：Wesley Matthews 访谈",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "interview.mp4"
+      ],
+      "input_bytes": 163680926,
+      "paths": {
+        "en": "tasks/en/P05-0003",
+        "zh": "tasks/zh/P05-0003"
+      }
+    },
+    {
+      "task_id": "P05-0004",
+      "family": "P05",
+      "level": "L2",
+      "title_en": "Central Illinois WWII Oral History: Merle Roughton",
+      "title_zh": "伊利诺伊州中部二战口述历史：Merle Roughton 访谈",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "interview.mp4"
+      ],
+      "input_bytes": 134463222,
+      "paths": {
+        "en": "tasks/en/P05-0004",
+        "zh": "tasks/zh/P05-0004"
+      }
+    },
+    {
+      "task_id": "P05-0005",
+      "family": "P05",
+      "level": "L2",
+      "title_en": "Global Lives Oral History: Ruixian Fan (Segment A)",
+      "title_zh": "全球生活口述史：樊瑞贤访谈（选段 A）",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "interview.mp4"
+      ],
+      "input_bytes": 268667290,
+      "paths": {
+        "en": "tasks/en/P05-0005",
+        "zh": "tasks/zh/P05-0005"
+      }
+    },
+    {
+      "task_id": "P05-0006",
+      "family": "P05",
+      "level": "L2",
+      "title_en": "Global Lives Oral History: Ruixian Fan (Segment B)",
+      "title_zh": "全球生活口述史：樊瑞贤访谈（选段 B）",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "interview.mp4"
+      ],
+      "input_bytes": 249848074,
+      "paths": {
+        "en": "tasks/en/P05-0006",
+        "zh": "tasks/zh/P05-0006"
+      }
+    },
+    {
+      "task_id": "P05-0007",
+      "family": "P05",
+      "level": "L2",
+      "title_en": "Chen Luyu in Conversation with Joan Chen: A Life in Cinema",
+      "title_zh": "鲁豫对话陈冲：走进电影人生",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "interview.mp4"
+      ],
+      "input_bytes": 224515086,
+      "paths": {
+        "en": "tasks/en/P05-0007",
+        "zh": "tasks/zh/P05-0007"
+      }
+    },
+    {
+      "task_id": "P05-0008",
+      "family": "P05",
+      "level": "L2",
+      "title_en": "Chen Luyu in Conversation with Zhong Meimei (Segment A)",
+      "title_zh": "鲁豫对话钟美美：从 13 岁到 19 岁（选段 A）",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "interview.mp4"
+      ],
+      "input_bytes": 218163080,
+      "paths": {
+        "en": "tasks/en/P05-0008",
+        "zh": "tasks/zh/P05-0008"
+      }
+    },
+    {
+      "task_id": "P05-0009",
+      "family": "P05",
+      "level": "L2",
+      "title_en": "Jia Zhangke & Walter Salles Screentalk | BFI",
+      "title_zh": "Jia Zhangke & Walter Salles Screentalk | BFI",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "interview.mp4"
+      ],
+      "input_bytes": 143152658,
+      "paths": {
+        "en": "tasks/en/P05-0009",
+        "zh": "tasks/zh/P05-0009"
+      }
+    },
+    {
+      "task_id": "P05-0010",
+      "family": "P05",
+      "level": "L2",
+      "title_en": "RBBS Bulletin Board Technical History Interview",
+      "title_zh": "RBBS 公告板技术史访谈",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "interview.mp4"
+      ],
+      "input_bytes": 140491527,
+      "paths": {
+        "en": "tasks/en/P05-0010",
+        "zh": "tasks/zh/P05-0010"
+      }
+    },
+    {
+      "task_id": "P05-0011",
+      "family": "P05",
+      "level": "L2",
+      "title_en": "BBS Documentary Interview: John Sheetz",
+      "title_zh": "BBS Documentary Interview: John Sheetz",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "interview.mp4"
+      ],
+      "input_bytes": 305268097,
+      "paths": {
+        "en": "tasks/en/P05-0011",
+        "zh": "tasks/zh/P05-0011"
+      }
+    },
+    {
+      "task_id": "P05-0012",
+      "family": "P05",
+      "level": "L2",
+      "title_en": "BBS Documentary Interview: Minor Threat",
+      "title_zh": "BBS Documentary Interview: Minor Threat",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "interview.mp4"
+      ],
+      "input_bytes": 155869577,
+      "paths": {
+        "en": "tasks/en/P05-0012",
+        "zh": "tasks/zh/P05-0012"
+      }
+    },
+    {
+      "task_id": "P05-0013",
+      "family": "P05",
+      "level": "L2",
+      "title_en": "BBS Documentary Interview Collection: Ryan Brown",
+      "title_zh": "BBS Documentary Interview Collection: Ryan Brown",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "interview.mp4"
+      ],
+      "input_bytes": 196964117,
+      "paths": {
+        "en": "tasks/en/P05-0013",
+        "zh": "tasks/zh/P05-0013"
+      }
+    },
+    {
+      "task_id": "P05-0014",
+      "family": "P05",
+      "level": "L2",
+      "title_en": "BBS Documentary Interview Collection: Ted Beatie",
+      "title_zh": "BBS Documentary Interview Collection: Ted Beatie",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "interview.mp4"
+      ],
+      "input_bytes": 172609119,
+      "paths": {
+        "en": "tasks/en/P05-0014",
+        "zh": "tasks/zh/P05-0014"
+      }
+    },
+    {
+      "task_id": "P05-0015",
+      "family": "P05",
+      "level": "L2",
+      "title_en": "BBS Documentary Interview: Philip J. Kaplan",
+      "title_zh": "BBS Documentary Interview: Philip J. Kaplan",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "interview.mp4"
+      ],
+      "input_bytes": 199455286,
+      "paths": {
+        "en": "tasks/en/P05-0015",
+        "zh": "tasks/zh/P05-0015"
+      }
+    },
+    {
+      "task_id": "P05-0016",
+      "family": "P05",
+      "level": "L2",
+      "title_en": "Jack Ma at Davos 2015: Failures and Rejections (Segment A)",
+      "title_zh": "马云达沃斯 2015 访谈：失败与拒绝（选段 A）",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "interview.mp4"
+      ],
+      "input_bytes": 120463778,
+      "paths": {
+        "en": "tasks/en/P05-0016",
+        "zh": "tasks/zh/P05-0016"
+      }
+    },
+    {
+      "task_id": "P05-0017",
+      "family": "P05",
+      "level": "L2",
+      "title_en": "BBS Documentary Interview: Bruce Fancher",
+      "title_zh": "BBS Documentary Interview: Bruce Fancher",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "interview.mp4"
+      ],
+      "input_bytes": 158036832,
+      "paths": {
+        "en": "tasks/en/P05-0017",
+        "zh": "tasks/zh/P05-0017"
+      }
+    },
+    {
+      "task_id": "P05-0018",
+      "family": "P05",
+      "level": "L2",
+      "title_en": "Jack Ma at Davos 2015: Failures and Rejections (Segment B)",
+      "title_zh": "马云达沃斯 2015 访谈：失败与拒绝（选段 B）",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "interview.mp4"
+      ],
+      "input_bytes": 174765734,
+      "paths": {
+        "en": "tasks/en/P05-0018",
+        "zh": "tasks/zh/P05-0018"
+      }
+    },
+    {
+      "task_id": "P05-0019",
+      "family": "P05",
+      "level": "L2",
+      "title_en": "Zhou Hongyi & Luo Yonghao: In-Depth Conversation on AI (Segment A)",
+      "title_zh": "周鸿祎对话罗永浩：深度谈 AI（选段 A）",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "interview.mp4"
+      ],
+      "input_bytes": 165512943,
+      "paths": {
+        "en": "tasks/en/P05-0019",
+        "zh": "tasks/zh/P05-0019"
+      }
+    },
+    {
+      "task_id": "P05-0020",
+      "family": "P05",
+      "level": "L2",
+      "title_en": "Zhou Hongyi & Luo Yonghao: In-Depth Conversation on AI (Segment B)",
+      "title_zh": "周鸿祎对话罗永浩：深度谈 AI（选段 B）",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "interview.mp4"
+      ],
+      "input_bytes": 86400454,
+      "paths": {
+        "en": "tasks/en/P05-0020",
+        "zh": "tasks/zh/P05-0020"
+      }
+    },
+    {
+      "task_id": "P05-0021",
+      "family": "P05",
+      "level": "L2",
+      "title_en": "Wu Xiaobo in Conversation with Ray Dalio: Navigating the Storm of Uncertainty (2022-05-23)",
+      "title_zh": "吴晓波对话瑞·达利欧：如何穿越不确定性风暴（2022-05-23）",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "interview.mp4"
+      ],
+      "input_bytes": 153006579,
+      "paths": {
+        "en": "tasks/en/P05-0021",
+        "zh": "tasks/zh/P05-0021"
+      }
+    },
+    {
+      "task_id": "P05-0022",
+      "family": "P05",
+      "level": "L2",
+      "title_en": "Central Illinois WWII Oral History: Ralph Langenheim of Urbana, Part Two",
+      "title_zh": "伊利诺伊州中部二战口述历史：Ralph Langenheim 访谈（下）",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "interview.mp4"
+      ],
+      "input_bytes": 122993739,
+      "paths": {
+        "en": "tasks/en/P05-0022",
+        "zh": "tasks/zh/P05-0022"
+      }
+    },
+    {
+      "task_id": "P05-0023",
+      "family": "P05",
+      "level": "L2",
+      "title_en": "Central Illinois WWII Oral History: Kermit Harden of Urbana",
+      "title_zh": "伊利诺伊州中部二战口述历史：Kermit Harden 访谈",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "interview.mp4"
+      ],
+      "input_bytes": 180851870,
+      "paths": {
+        "en": "tasks/en/P05-0023",
+        "zh": "tasks/zh/P05-0023"
+      }
+    },
+    {
+      "task_id": "P05-0024",
+      "family": "P05",
+      "level": "L2",
+      "title_en": "Chen Luyu in Conversation with Zhong Meimei (Segment B)",
+      "title_zh": "鲁豫对话钟美美：从 13 岁到 19 岁（选段 B）",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "interview.mp4"
+      ],
+      "input_bytes": 158300573,
+      "paths": {
+        "en": "tasks/en/P05-0024",
+        "zh": "tasks/zh/P05-0024"
+      }
+    },
+    {
+      "task_id": "P05-0025",
+      "family": "P05",
+      "level": "L2",
+      "title_en": "Chen Luyu in Conversation with Xu Zhiyuan: Life as Ongoing Writing (Segment A)",
+      "title_zh": "鲁豫对话许知远：人生是一场持续的写作（选段 A）",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "interview.mp4"
+      ],
+      "input_bytes": 275621848,
+      "paths": {
+        "en": "tasks/en/P05-0025",
+        "zh": "tasks/zh/P05-0025"
+      }
+    },
+    {
+      "task_id": "P05-0026",
+      "family": "P05",
+      "level": "L2",
+      "title_en": "Chen Luyu in Conversation with Xu Zhiyuan: Life as Ongoing Writing (Segment B)",
+      "title_zh": "鲁豫对话许知远：人生是一场持续的写作（选段 B）",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "interview.mp4"
+      ],
+      "input_bytes": 287123684,
+      "paths": {
+        "en": "tasks/en/P05-0026",
+        "zh": "tasks/zh/P05-0026"
+      }
+    },
+    {
+      "task_id": "P05-0027",
+      "family": "P05",
+      "level": "L2",
+      "title_en": "Hou Hsiao-Hsien in Conversation with Tony Rayns | BFI",
+      "title_zh": "Hou Hsiao-Hsien in Conversation with Tony Rayns | BFI",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "interview.mp4"
+      ],
+      "input_bytes": 321896637,
+      "paths": {
+        "en": "tasks/en/P05-0027",
+        "zh": "tasks/zh/P05-0027"
+      }
+    },
+    {
+      "task_id": "P05-0028",
+      "family": "P05",
+      "level": "L2",
+      "title_en": "BBS Documentary Interview Collection: Milky and Liz",
+      "title_zh": "BBS 纪录片访谈集：Milky 与 Liz",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "interview.mp4"
+      ],
+      "input_bytes": 142192587,
+      "paths": {
+        "en": "tasks/en/P05-0028",
+        "zh": "tasks/zh/P05-0028"
+      }
+    },
+    {
+      "task_id": "P05-0029",
+      "family": "P05",
+      "level": "L2",
+      "title_en": "Chen Luyu in Conversation with Cai Lei & Duan Rui: Never Giving Up",
+      "title_zh": "鲁豫对话蔡磊、段睿：只要不放弃",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "interview.mp4"
+      ],
+      "input_bytes": 119492047,
+      "paths": {
+        "en": "tasks/en/P05-0029",
+        "zh": "tasks/zh/P05-0029"
+      }
+    },
+    {
+      "task_id": "P05-0030",
+      "family": "P05",
+      "level": "L2",
+      "title_en": "Chen Luyu in Conversation with Pang Ying & Zhan Qingyun: Three Generations in Expression",
+      "title_zh": "鲁豫对话庞颖、詹青云：跨越三代人的表达",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "interview.mp4"
+      ],
+      "input_bytes": 182231606,
+      "paths": {
+        "en": "tasks/en/P05-0030",
+        "zh": "tasks/zh/P05-0030"
+      }
+    },
+    {
+      "task_id": "P06-0001",
+      "family": "P06",
+      "level": "L2",
+      "title_en": "River Boating and Rapids",
+      "title_zh": "河道泛舟与急流",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "clips/clip-01.mp4",
+        "clips/clip-02.mp4",
+        "clips/clip-03.mp4",
+        "clips/clip-04.mp4",
+        "clips/clip-05.mp4",
+        "clips/clip-06.mp4",
+        "clips/clip-07.mp4",
+        "clips/clip-08.mp4",
+        "music.wav"
+      ],
+      "input_bytes": 79931324,
+      "paths": {
+        "en": "tasks/en/P06-0001",
+        "zh": "tasks/zh/P06-0001"
+      }
+    },
+    {
+      "task_id": "P06-0002",
+      "family": "P06",
+      "level": "L2",
+      "title_en": "Daytime Woodland and Rock-Face Landscapes",
+      "title_zh": "林地与岩壁的日间景观",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "clips/clip-01.mp4",
+        "clips/clip-02.mp4",
+        "clips/clip-03.mp4",
+        "clips/clip-04.mp4",
+        "clips/clip-05.mp4",
+        "clips/clip-06.mp4",
+        "clips/clip-07.mp4",
+        "clips/clip-08.mp4",
+        "clips/clip-09.mp4",
+        "clips/clip-10.mp4",
+        "clips/clip-11.mp4",
+        "clips/clip-12.mp4",
+        "clips/clip-13.mp4",
+        "clips/clip-14.mp4",
+        "clips/clip-15.mp4",
+        "clips/clip-16.mp4",
+        "clips/clip-17.mp4",
+        "clips/clip-18.mp4",
+        "music.wav"
+      ],
+      "input_bytes": 166394465,
+      "paths": {
+        "en": "tasks/en/P06-0002",
+        "zh": "tasks/zh/P06-0002"
+      }
+    },
+    {
+      "task_id": "P06-0003",
+      "family": "P06",
+      "level": "L2",
+      "title_en": "Forest Valleys, Mountain Ridges, and Shorelines",
+      "title_zh": "森林溪谷、山脊与水岸",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "clips/clip-01.mp4",
+        "clips/clip-02.mp4",
+        "clips/clip-03.mp4",
+        "clips/clip-04.mp4",
+        "clips/clip-05.mp4",
+        "clips/clip-06.mp4",
+        "clips/clip-07.mp4",
+        "clips/clip-08.mp4",
+        "clips/clip-09.mp4",
+        "clips/clip-10.mp4",
+        "clips/clip-11.mp4",
+        "clips/clip-12.mp4",
+        "clips/clip-13.mp4",
+        "clips/clip-14.mp4",
+        "clips/clip-15.mp4",
+        "clips/clip-16.mp4",
+        "music.wav"
+      ],
+      "input_bytes": 122762968,
+      "paths": {
+        "en": "tasks/en/P06-0003",
+        "zh": "tasks/zh/P06-0003"
+      }
+    },
+    {
+      "task_id": "P06-0004",
+      "family": "P06",
+      "level": "L2",
+      "title_en": "Mountain Railway and Misty Mountain Scenery",
+      "title_zh": "山地铁路与雾中山景",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "clips/clip-01.mp4",
+        "clips/clip-02.mp4",
+        "clips/clip-03.mp4",
+        "clips/clip-04.mp4",
+        "clips/clip-05.mp4",
+        "clips/clip-06.mp4",
+        "clips/clip-07.mp4",
+        "clips/clip-08.mp4",
+        "clips/clip-09.mp4",
+        "clips/clip-10.mp4",
+        "clips/clip-11.mp4",
+        "clips/clip-12.mp4",
+        "clips/clip-13.mp4",
+        "clips/clip-14.mp4",
+        "clips/clip-15.mp4",
+        "music.wav"
+      ],
+      "input_bytes": 48988735,
+      "paths": {
+        "en": "tasks/en/P06-0004",
+        "zh": "tasks/zh/P06-0004"
+      }
+    },
+    {
+      "task_id": "P06-0005",
+      "family": "P06",
+      "level": "L2",
+      "title_en": "Stegner Walking Landscape",
+      "title_zh": "斯泰格纳步行景观",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "clips/clip-01.mp4",
+        "clips/clip-02.mp4",
+        "clips/clip-03.mp4",
+        "clips/clip-04.mp4",
+        "clips/clip-05.mp4",
+        "clips/clip-06.mp4",
+        "clips/clip-07.mp4",
+        "clips/clip-08.mp4",
+        "clips/clip-09.mp4",
+        "clips/clip-10.mp4",
+        "music.wav"
+      ],
+      "input_bytes": 185521743,
+      "paths": {
+        "en": "tasks/en/P06-0005",
+        "zh": "tasks/zh/P06-0005"
+      }
+    },
+    {
+      "task_id": "P06-0006",
+      "family": "P06",
+      "level": "L2",
+      "title_en": "Glacier and Rocky Mountain Trek",
+      "title_zh": "冰川与岩山徒步",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "clips/clip-01.mp4",
+        "clips/clip-02.mp4",
+        "clips/clip-03.mp4",
+        "clips/clip-04.mp4",
+        "clips/clip-05.mp4",
+        "clips/clip-06.mp4",
+        "clips/clip-07.mp4",
+        "clips/clip-08.mp4",
+        "clips/clip-09.mp4",
+        "clips/clip-10.mp4",
+        "clips/clip-11.mp4",
+        "clips/clip-12.mp4",
+        "clips/clip-13.mp4",
+        "clips/clip-14.mp4",
+        "clips/clip-15.mp4",
+        "clips/clip-16.mp4",
+        "clips/clip-17.mp4",
+        "music.wav"
+      ],
+      "input_bytes": 81016126,
+      "paths": {
+        "en": "tasks/en/P06-0006",
+        "zh": "tasks/zh/P06-0006"
+      }
+    },
+    {
+      "task_id": "P06-0007",
+      "family": "P06",
+      "level": "L2",
+      "title_en": "Movement Rhythm of Indigenous Drum and Solo Dance",
+      "title_zh": "原住民鼓舞与独舞的运动节奏",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "clips/clip-01.mp4",
+        "clips/clip-02.mp4",
+        "clips/clip-03.mp4",
+        "clips/clip-04.mp4",
+        "clips/clip-05.mp4",
+        "clips/clip-06.mp4",
+        "clips/clip-07.mp4",
+        "clips/clip-08.mp4",
+        "clips/clip-09.mp4",
+        "clips/clip-10.mp4",
+        "music.wav"
+      ],
+      "input_bytes": 57507358,
+      "paths": {
+        "en": "tasks/en/P06-0007",
+        "zh": "tasks/zh/P06-0007"
+      }
+    },
+    {
+      "task_id": "P06-0008",
+      "family": "P06",
+      "level": "L2",
+      "title_en": "Kathak and Cross-Regional Traditional Stage",
+      "title_zh": "卡塔克与跨地域传统舞台",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "clips/clip-01.mp4",
+        "clips/clip-02.mp4",
+        "clips/clip-03.mp4",
+        "clips/clip-04.mp4",
+        "clips/clip-05.mp4",
+        "clips/clip-06.mp4",
+        "clips/clip-07.mp4",
+        "clips/clip-08.mp4",
+        "clips/clip-09.mp4",
+        "clips/clip-10.mp4",
+        "clips/clip-11.mp4",
+        "music.wav"
+      ],
+      "input_bytes": 72029440,
+      "paths": {
+        "en": "tasks/en/P06-0008",
+        "zh": "tasks/zh/P06-0008"
+      }
+    },
+    {
+      "task_id": "P06-0009",
+      "family": "P06",
+      "level": "L2",
+      "title_en": "Indoor and Outdoor Equipment Strength Training",
+      "title_zh": "室内外器械力量训练",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "clips/clip-01.mp4",
+        "clips/clip-02.mp4",
+        "clips/clip-03.mp4",
+        "clips/clip-04.mp4",
+        "clips/clip-05.mp4",
+        "clips/clip-06.mp4",
+        "clips/clip-07.mp4",
+        "clips/clip-08.mp4",
+        "clips/clip-09.mp4",
+        "clips/clip-10.mp4",
+        "clips/clip-11.mp4",
+        "clips/clip-12.mp4",
+        "clips/clip-13.mp4",
+        "clips/clip-14.mp4",
+        "music.wav"
+      ],
+      "input_bytes": 30172820,
+      "paths": {
+        "en": "tasks/en/P06-0009",
+        "zh": "tasks/zh/P06-0009"
+      }
+    },
+    {
+      "task_id": "P06-0010",
+      "family": "P06",
+      "level": "L2",
+      "title_en": "Basketball Offense and Defense Across Broadcast Angles",
+      "title_zh": "不同转播视角里的篮球攻防",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "clips/clip-01.mp4",
+        "clips/clip-02.mp4",
+        "clips/clip-03.mp4",
+        "clips/clip-04.mp4",
+        "clips/clip-05.mp4",
+        "clips/clip-06.mp4",
+        "clips/clip-07.mp4",
+        "clips/clip-08.mp4",
+        "clips/clip-09.mp4",
+        "clips/clip-10.mp4",
+        "clips/clip-11.mp4",
+        "clips/clip-12.mp4",
+        "clips/clip-13.mp4",
+        "clips/clip-14.mp4",
+        "music.wav"
+      ],
+      "input_bytes": 61142186,
+      "paths": {
+        "en": "tasks/en/P06-0010",
+        "zh": "tasks/zh/P06-0010"
+      }
+    },
+    {
+      "task_id": "P06-0011",
+      "family": "P06",
+      "level": "L2",
+      "title_en": "Indoor Aerobics Instruction and Cardio Formation",
+      "title_zh": "室内领操和有氧队列",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "clips/clip-01.mp4",
+        "clips/clip-02.mp4",
+        "clips/clip-03.mp4",
+        "clips/clip-04.mp4",
+        "clips/clip-05.mp4",
+        "clips/clip-06.mp4",
+        "clips/clip-07.mp4",
+        "clips/clip-08.mp4",
+        "clips/clip-09.mp4",
+        "clips/clip-10.mp4",
+        "clips/clip-11.mp4",
+        "music.wav"
+      ],
+      "input_bytes": 67386237,
+      "paths": {
+        "en": "tasks/en/P06-0011",
+        "zh": "tasks/zh/P06-0011"
+      }
+    },
+    {
+      "task_id": "P06-0012",
+      "family": "P06",
+      "level": "L2",
+      "title_en": "Gym Leg Workout",
+      "title_zh": "健身房腿部训练",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "clips/clip-01.mp4",
+        "clips/clip-02.mp4",
+        "clips/clip-03.mp4",
+        "clips/clip-04.mp4",
+        "clips/clip-05.mp4",
+        "clips/clip-06.mp4",
+        "clips/clip-07.mp4",
+        "clips/clip-08.mp4",
+        "clips/clip-09.mp4",
+        "clips/clip-10.mp4",
+        "music.wav"
+      ],
+      "input_bytes": 55720406,
+      "paths": {
+        "en": "tasks/en/P06-0012",
+        "zh": "tasks/zh/P06-0012"
+      }
+    },
+    {
+      "task_id": "P06-0013",
+      "family": "P06",
+      "level": "L2",
+      "title_en": "Rail Transit and Urban Connections",
+      "title_zh": "轨道交通与城市接驳",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "clips/clip-01.mp4",
+        "clips/clip-02.mp4",
+        "clips/clip-03.mp4",
+        "clips/clip-04.mp4",
+        "clips/clip-05.mp4",
+        "clips/clip-06.mp4",
+        "clips/clip-07.mp4",
+        "clips/clip-08.mp4",
+        "clips/clip-09.mp4",
+        "clips/clip-10.mp4",
+        "clips/clip-11.mp4",
+        "clips/clip-12.mp4",
+        "clips/clip-13.mp4",
+        "clips/clip-14.mp4",
+        "clips/clip-15.mp4",
+        "clips/clip-16.mp4",
+        "clips/clip-17.mp4",
+        "clips/clip-18.mp4",
+        "music.wav"
+      ],
+      "input_bytes": 300872186,
+      "paths": {
+        "en": "tasks/en/P06-0013",
+        "zh": "tasks/zh/P06-0013"
+      }
+    },
+    {
+      "task_id": "P06-0014",
+      "family": "P06",
+      "level": "L2",
+      "title_en": "Public Spaces in Maribor and Other Cities",
+      "title_zh": "马里博尔等城市的公共空间",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "clips/clip-01.mp4",
+        "clips/clip-02.mp4",
+        "clips/clip-03.mp4",
+        "clips/clip-04.mp4",
+        "clips/clip-05.mp4",
+        "clips/clip-06.mp4",
+        "clips/clip-07.mp4",
+        "clips/clip-08.mp4",
+        "clips/clip-09.mp4",
+        "clips/clip-10.mp4",
+        "clips/clip-11.mp4",
+        "clips/clip-12.mp4",
+        "clips/clip-13.mp4",
+        "clips/clip-14.mp4",
+        "clips/clip-15.mp4",
+        "clips/clip-16.mp4",
+        "clips/clip-17.mp4",
+        "music.wav"
+      ],
+      "input_bytes": 131897273,
+      "paths": {
+        "en": "tasks/en/P06-0014",
+        "zh": "tasks/zh/P06-0014"
+      }
+    },
+    {
+      "task_id": "P06-0015",
+      "family": "P06",
+      "level": "L2",
+      "title_en": "Urban Pedestrian Scenes and Public Activities",
+      "title_zh": "城市人行场景与公共活动",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "clips/clip-01.mp4",
+        "clips/clip-02.mp4",
+        "clips/clip-03.mp4",
+        "clips/clip-04.mp4",
+        "clips/clip-05.mp4",
+        "clips/clip-06.mp4",
+        "clips/clip-07.mp4",
+        "clips/clip-08.mp4",
+        "clips/clip-09.mp4",
+        "clips/clip-10.mp4",
+        "clips/clip-11.mp4",
+        "clips/clip-12.mp4",
+        "clips/clip-13.mp4",
+        "clips/clip-14.mp4",
+        "clips/clip-15.mp4",
+        "clips/clip-16.mp4",
+        "clips/clip-17.mp4",
+        "music.wav"
+      ],
+      "input_bytes": 172749523,
+      "paths": {
+        "en": "tasks/en/P06-0015",
+        "zh": "tasks/zh/P06-0015"
+      }
+    },
+    {
+      "task_id": "P06-0016",
+      "family": "P06",
+      "level": "L2",
+      "title_en": "Urban Market and Pedestrian Shopping Street",
+      "title_zh": "城市集市与人行商业街",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "clips/clip-01.mp4",
+        "clips/clip-02.mp4",
+        "clips/clip-03.mp4",
+        "clips/clip-04.mp4",
+        "clips/clip-05.mp4",
+        "clips/clip-06.mp4",
+        "clips/clip-07.mp4",
+        "clips/clip-08.mp4",
+        "clips/clip-09.mp4",
+        "clips/clip-10.mp4",
+        "clips/clip-11.mp4",
+        "clips/clip-12.mp4",
+        "clips/clip-13.mp4",
+        "clips/clip-14.mp4",
+        "music.wav"
+      ],
+      "input_bytes": 114207664,
+      "paths": {
+        "en": "tasks/en/P06-0016",
+        "zh": "tasks/zh/P06-0016"
+      }
+    },
+    {
+      "task_id": "P06-0017",
+      "family": "P06",
+      "level": "L2",
+      "title_en": "Street Walking and Commute Transfers",
+      "title_zh": "街头步行与通勤接驳",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "clips/clip-01.mp4",
+        "clips/clip-02.mp4",
+        "clips/clip-03.mp4",
+        "clips/clip-04.mp4",
+        "clips/clip-05.mp4",
+        "clips/clip-06.mp4",
+        "clips/clip-07.mp4",
+        "clips/clip-08.mp4",
+        "clips/clip-09.mp4",
+        "clips/clip-10.mp4",
+        "clips/clip-11.mp4",
+        "clips/clip-12.mp4",
+        "clips/clip-13.mp4",
+        "clips/clip-14.mp4",
+        "clips/clip-15.mp4",
+        "music.wav"
+      ],
+      "input_bytes": 160309309,
+      "paths": {
+        "en": "tasks/en/P06-0017",
+        "zh": "tasks/zh/P06-0017"
+      }
+    },
+    {
+      "task_id": "P06-0018",
+      "family": "P06",
+      "level": "L2",
+      "title_en": "Urban Architecture and Street Spaces",
+      "title_zh": "城市建筑与街道空间",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "clips/clip-01.mp4",
+        "clips/clip-02.mp4",
+        "clips/clip-03.mp4",
+        "clips/clip-04.mp4",
+        "clips/clip-05.mp4",
+        "clips/clip-06.mp4",
+        "clips/clip-07.mp4",
+        "clips/clip-08.mp4",
+        "clips/clip-09.mp4",
+        "clips/clip-10.mp4",
+        "clips/clip-11.mp4",
+        "clips/clip-12.mp4",
+        "clips/clip-13.mp4",
+        "clips/clip-14.mp4",
+        "clips/clip-15.mp4",
+        "clips/clip-16.mp4",
+        "music.wav"
+      ],
+      "input_bytes": 98748407,
+      "paths": {
+        "en": "tasks/en/P06-0018",
+        "zh": "tasks/zh/P06-0018"
+      }
+    },
+    {
+      "task_id": "P06-0019",
+      "family": "P06",
+      "level": "L2",
+      "title_en": "Stirring and Ingredients on the Kitchen Counter",
+      "title_zh": "料理台上的搅拌和配料",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "clips/clip-01.mp4",
+        "clips/clip-02.mp4",
+        "clips/clip-03.mp4",
+        "clips/clip-04.mp4",
+        "clips/clip-05.mp4",
+        "clips/clip-06.mp4",
+        "clips/clip-07.mp4",
+        "clips/clip-08.mp4",
+        "clips/clip-09.mp4",
+        "clips/clip-10.mp4",
+        "music.wav"
+      ],
+      "input_bytes": 24104739,
+      "paths": {
+        "en": "tasks/en/P06-0019",
+        "zh": "tasks/zh/P06-0019"
+      }
+    },
+    {
+      "task_id": "P06-0020",
+      "family": "P06",
+      "level": "L2",
+      "title_en": "From Meat Prep to the Pan",
+      "title_zh": "肉类备料到下锅",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "clips/clip-01.mp4",
+        "clips/clip-02.mp4",
+        "clips/clip-03.mp4",
+        "clips/clip-04.mp4",
+        "clips/clip-05.mp4",
+        "clips/clip-06.mp4",
+        "clips/clip-07.mp4",
+        "clips/clip-08.mp4",
+        "clips/clip-09.mp4",
+        "clips/clip-10.mp4",
+        "music.wav"
+      ],
+      "input_bytes": 45736327,
+      "paths": {
+        "en": "tasks/en/P06-0020",
+        "zh": "tasks/zh/P06-0020"
+      }
+    },
+    {
+      "task_id": "P06-0021",
+      "family": "P06",
+      "level": "L2",
+      "title_en": "Market Giant-Pan Paella Cooking and Stall Foot Traffic",
+      "title_zh": "市场大锅海鲜饭的制作与摊前动线",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "clips/clip-01.mp4",
+        "clips/clip-02.mp4",
+        "clips/clip-03.mp4",
+        "clips/clip-04.mp4",
+        "clips/clip-05.mp4",
+        "clips/clip-06.mp4",
+        "clips/clip-07.mp4",
+        "clips/clip-08.mp4",
+        "clips/clip-09.mp4",
+        "clips/clip-10.mp4",
+        "clips/clip-11.mp4",
+        "music.wav"
+      ],
+      "input_bytes": 188248524,
+      "paths": {
+        "en": "tasks/en/P06-0021",
+        "zh": "tasks/zh/P06-0021"
+      }
+    },
+    {
+      "task_id": "P06-0022",
+      "family": "P06",
+      "level": "L2",
+      "title_en": "Close-Up Seafood Cooking Process",
+      "title_zh": "海鲜料理的近景工序",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "clips/clip-01.mp4",
+        "clips/clip-02.mp4",
+        "clips/clip-03.mp4",
+        "clips/clip-04.mp4",
+        "clips/clip-05.mp4",
+        "clips/clip-06.mp4",
+        "clips/clip-07.mp4",
+        "clips/clip-08.mp4",
+        "clips/clip-09.mp4",
+        "clips/clip-10.mp4",
+        "music.wav"
+      ],
+      "input_bytes": 74377111,
+      "paths": {
+        "en": "tasks/en/P06-0022",
+        "zh": "tasks/zh/P06-0022"
+      }
+    },
+    {
+      "task_id": "P06-0023",
+      "family": "P06",
+      "level": "L2",
+      "title_en": "Snow Hiking, Forest Rest, and Outdoor Gear",
+      "title_zh": "雪地徒步、林间休息与户外装备",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "clips/clip-01.mp4",
+        "clips/clip-02.mp4",
+        "clips/clip-03.mp4",
+        "clips/clip-04.mp4",
+        "clips/clip-05.mp4",
+        "clips/clip-06.mp4",
+        "clips/clip-07.mp4",
+        "clips/clip-08.mp4",
+        "clips/clip-09.mp4",
+        "clips/clip-10.mp4",
+        "clips/clip-11.mp4",
+        "clips/clip-12.mp4",
+        "music.wav"
+      ],
+      "input_bytes": 101201438,
+      "paths": {
+        "en": "tasks/en/P06-0023",
+        "zh": "tasks/zh/P06-0023"
+      }
+    },
+    {
+      "task_id": "P06-0024",
+      "family": "P06",
+      "level": "L2",
+      "title_en": "Visible Details of Cooking and Craft Brewing Equipment",
+      "title_zh": "料理与精酿设备的可见细节",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "clips/clip-01.mp4",
+        "clips/clip-02.mp4",
+        "clips/clip-03.mp4",
+        "clips/clip-04.mp4",
+        "clips/clip-05.mp4",
+        "clips/clip-06.mp4",
+        "clips/clip-07.mp4",
+        "clips/clip-08.mp4",
+        "clips/clip-09.mp4",
+        "clips/clip-10.mp4",
+        "clips/clip-11.mp4",
+        "clips/clip-12.mp4",
+        "clips/clip-13.mp4",
+        "clips/clip-14.mp4",
+        "clips/clip-15.mp4",
+        "music.wav"
+      ],
+      "input_bytes": 67584090,
+      "paths": {
+        "en": "tasks/en/P06-0024",
+        "zh": "tasks/zh/P06-0024"
+      }
+    },
+    {
+      "task_id": "P06-0025",
+      "family": "P06",
+      "level": "L2",
+      "title_en": "Handcrafted Rope and the Shaping of Traditional Utensils",
+      "title_zh": "手工绳材与传统器具的成形",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "clips/clip-01.mp4",
+        "clips/clip-02.mp4",
+        "clips/clip-03.mp4",
+        "clips/clip-04.mp4",
+        "clips/clip-05.mp4",
+        "clips/clip-06.mp4",
+        "clips/clip-07.mp4",
+        "clips/clip-08.mp4",
+        "clips/clip-09.mp4",
+        "clips/clip-10.mp4",
+        "clips/clip-11.mp4",
+        "music.wav"
+      ],
+      "input_bytes": 171943607,
+      "paths": {
+        "en": "tasks/en/P06-0025",
+        "zh": "tasks/zh/P06-0025"
+      }
+    },
+    {
+      "task_id": "P06-0026",
+      "family": "P06",
+      "level": "L2",
+      "title_en": "Handicraft Processing and Daily Labor",
+      "title_zh": "手工加工与日常劳作",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "clips/clip-01.mp4",
+        "clips/clip-02.mp4",
+        "clips/clip-03.mp4",
+        "clips/clip-04.mp4",
+        "clips/clip-05.mp4",
+        "clips/clip-06.mp4",
+        "clips/clip-07.mp4",
+        "clips/clip-08.mp4",
+        "clips/clip-09.mp4",
+        "clips/clip-10.mp4",
+        "clips/clip-11.mp4",
+        "clips/clip-12.mp4",
+        "clips/clip-13.mp4",
+        "clips/clip-14.mp4",
+        "clips/clip-15.mp4",
+        "music.wav"
+      ],
+      "input_bytes": 81396926,
+      "paths": {
+        "en": "tasks/en/P06-0026",
+        "zh": "tasks/zh/P06-0026"
+      }
+    },
+    {
+      "task_id": "P06-0027",
+      "family": "P06",
+      "level": "L2",
+      "title_en": "Rolling, Shearing, and Traditional Crafts",
+      "title_zh": "卷制、剪毛与传统手工",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "clips/clip-01.mp4",
+        "clips/clip-02.mp4",
+        "clips/clip-03.mp4",
+        "clips/clip-04.mp4",
+        "clips/clip-05.mp4",
+        "clips/clip-06.mp4",
+        "clips/clip-07.mp4",
+        "clips/clip-08.mp4",
+        "clips/clip-09.mp4",
+        "clips/clip-10.mp4",
+        "clips/clip-11.mp4",
+        "clips/clip-12.mp4",
+        "clips/clip-13.mp4",
+        "clips/clip-14.mp4",
+        "clips/clip-15.mp4",
+        "clips/clip-16.mp4",
+        "music.wav"
+      ],
+      "input_bytes": 114744335,
+      "paths": {
+        "en": "tasks/en/P06-0027",
+        "zh": "tasks/zh/P06-0027"
+      }
+    },
+    {
+      "task_id": "P06-0028",
+      "family": "P06",
+      "level": "L2",
+      "title_en": "Workshop Component Sanding and Assembly",
+      "title_zh": "作坊构件打磨和组装",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "clips/clip-01.mp4",
+        "clips/clip-02.mp4",
+        "clips/clip-03.mp4",
+        "clips/clip-04.mp4",
+        "clips/clip-05.mp4",
+        "clips/clip-06.mp4",
+        "clips/clip-07.mp4",
+        "clips/clip-08.mp4",
+        "clips/clip-09.mp4",
+        "clips/clip-10.mp4",
+        "clips/clip-11.mp4",
+        "music.wav"
+      ],
+      "input_bytes": 140162771,
+      "paths": {
+        "en": "tasks/en/P06-0028",
+        "zh": "tasks/zh/P06-0028"
+      }
+    },
+    {
+      "task_id": "P06-0029",
+      "family": "P06",
+      "level": "L2",
+      "title_en": "Strolling and Sightseeing in Classical Shanghai Gardens",
+      "title_zh": "上海古典园林的步行与观景",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "clips/clip-01.mp4",
+        "clips/clip-02.mp4",
+        "clips/clip-03.mp4",
+        "clips/clip-04.mp4",
+        "clips/clip-05.mp4",
+        "clips/clip-06.mp4",
+        "clips/clip-07.mp4",
+        "clips/clip-08.mp4",
+        "clips/clip-09.mp4",
+        "clips/clip-10.mp4",
+        "clips/clip-11.mp4",
+        "clips/clip-12.mp4",
+        "music.wav"
+      ],
+      "input_bytes": 220334691,
+      "paths": {
+        "en": "tasks/en/P06-0029",
+        "zh": "tasks/zh/P06-0029"
+      }
+    },
+    {
+      "task_id": "P06-0030",
+      "family": "P06",
+      "level": "L2",
+      "title_en": "Observing Goat Activities Across Different Locations",
+      "title_zh": "不同场地的山羊活动观察",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "clips/clip-01.mp4",
+        "clips/clip-02.mp4",
+        "clips/clip-03.mp4",
+        "clips/clip-04.mp4",
+        "clips/clip-05.mp4",
+        "clips/clip-06.mp4",
+        "clips/clip-07.mp4",
+        "clips/clip-08.mp4",
+        "clips/clip-09.mp4",
+        "clips/clip-10.mp4",
+        "clips/clip-11.mp4",
+        "clips/clip-12.mp4",
+        "music.wav"
+      ],
+      "input_bytes": 166599071,
+      "paths": {
+        "en": "tasks/en/P06-0030",
+        "zh": "tasks/zh/P06-0030"
+      }
+    },
+    {
+      "task_id": "P07-0001",
+      "family": "P07",
+      "level": "L3",
+      "title_en": "Multi-Camera Directing for a Product Project Kickoff",
+      "title_zh": "产品项目启动多机位导播",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "cameras/closeup1.mp4",
+        "cameras/closeup2.mp4",
+        "cameras/closeup3.mp4",
+        "cameras/closeup4.mp4",
+        "cameras/corner.mp4",
+        "program.wav"
+      ],
+      "input_bytes": 26466866,
+      "paths": {
+        "en": "tasks/en/P07-0001",
+        "zh": "tasks/zh/P07-0001"
+      }
+    },
+    {
+      "task_id": "P07-0002",
+      "family": "P07",
+      "level": "L3",
+      "title_en": "Multi-Camera Directing for User Research Presentation",
+      "title_zh": "用户调研汇报多机位导播",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "cameras/closeup1.mp4",
+        "cameras/closeup2.mp4",
+        "cameras/closeup3.mp4",
+        "cameras/closeup4.mp4",
+        "cameras/corner.mp4",
+        "program.wav"
+      ],
+      "input_bytes": 33980099,
+      "paths": {
+        "en": "tasks/en/P07-0002",
+        "zh": "tasks/zh/P07-0002"
+      }
+    },
+    {
+      "task_id": "P07-0003",
+      "family": "P07",
+      "level": "L3",
+      "title_en": "Multi-Camera Directing for UI Proposal Debate",
+      "title_zh": "界面提案争议多机位导播",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "cameras/closeup1.mp4",
+        "cameras/closeup2.mp4",
+        "cameras/closeup3.mp4",
+        "cameras/closeup4.mp4",
+        "cameras/corner.mp4",
+        "program.wav"
+      ],
+      "input_bytes": 35405492,
+      "paths": {
+        "en": "tasks/en/P07-0003",
+        "zh": "tasks/zh/P07-0003"
+      }
+    },
+    {
+      "task_id": "P07-0004",
+      "family": "P07",
+      "level": "L3",
+      "title_en": "Multi-Camera Directing for a Product Prototype Demo",
+      "title_zh": "产品原型演示多机位导播",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "cameras/closeup1.mp4",
+        "cameras/closeup2.mp4",
+        "cameras/closeup3.mp4",
+        "cameras/closeup4.mp4",
+        "cameras/corner.mp4",
+        "program.wav"
+      ],
+      "input_bytes": 58760067,
+      "paths": {
+        "en": "tasks/en/P07-0004",
+        "zh": "tasks/zh/P07-0004"
+      }
+    },
+    {
+      "task_id": "P07-0005",
+      "family": "P07",
+      "level": "L3",
+      "title_en": "Haydn Live Performance Multi-Camera Directing",
+      "title_zh": "海顿现场演奏多机位导播",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "cameras/above.mp4",
+        "cameras/cam1.mp4",
+        "cameras/cam2.mp4",
+        "cameras/face.mp4",
+        "cameras/side.mp4",
+        "program.wav"
+      ],
+      "input_bytes": 172243632,
+      "paths": {
+        "en": "tasks/en/P07-0005",
+        "zh": "tasks/zh/P07-0005"
+      }
+    },
+    {
+      "task_id": "P07-0006",
+      "family": "P07",
+      "level": "L3",
+      "title_en": "Multi-Camera Directing for Instrumental Performance",
+      "title_zh": "乐器演奏多机位导播",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "cameras/cam1.mp4",
+        "cameras/cam2.mp4",
+        "cameras/face.mp4",
+        "program.wav"
+      ],
+      "input_bytes": 184672999,
+      "paths": {
+        "en": "tasks/en/P07-0006",
+        "zh": "tasks/zh/P07-0006"
+      }
+    },
+    {
+      "task_id": "P07-0007",
+      "family": "P07",
+      "level": "L3",
+      "title_en": "Multi-Camera Directing for a Live Liszt Performance",
+      "title_zh": "李斯特现场演奏多机位导播",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "cameras/above.mp4",
+        "cameras/cam1.mp4",
+        "cameras/cam2.mp4",
+        "cameras/face.mp4",
+        "cameras/side.mp4",
+        "program.wav"
+      ],
+      "input_bytes": 385376546,
+      "paths": {
+        "en": "tasks/en/P07-0007",
+        "zh": "tasks/zh/P07-0007"
+      }
+    },
+    {
+      "task_id": "P07-0008",
+      "family": "P07",
+      "level": "L3",
+      "title_en": "Liszt Rehearsal Multi-Camera Directing",
+      "title_zh": "李斯特排练多机位导播",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "cameras/above.mp4",
+        "cameras/cam1.mp4",
+        "cameras/cam2.mp4",
+        "cameras/side.mp4",
+        "program.wav"
+      ],
+      "input_bytes": 413053029,
+      "paths": {
+        "en": "tasks/en/P07-0008",
+        "zh": "tasks/zh/P07-0008"
+      }
+    },
+    {
+      "task_id": "P07-0009",
+      "family": "P07",
+      "level": "L3",
+      "title_en": "Roundtable Meeting Multi-Camera Directing (Session 1)",
+      "title_zh": "圆桌会议多机位导播（场次 1）",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "cameras/closeup1.mp4",
+        "cameras/closeup2.mp4",
+        "cameras/closeup3.mp4",
+        "cameras/closeup4.mp4",
+        "cameras/corner.mp4",
+        "program.wav"
+      ],
+      "input_bytes": 178361873,
+      "paths": {
+        "en": "tasks/en/P07-0009",
+        "zh": "tasks/zh/P07-0009"
+      }
+    },
+    {
+      "task_id": "P07-0010",
+      "family": "P07",
+      "level": "L3",
+      "title_en": "Roundtable Meeting Multi-Camera Directing (Session 2)",
+      "title_zh": "圆桌会议多机位导播（场次 2）",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "cameras/closeup2.mp4",
+        "cameras/closeup3.mp4",
+        "cameras/closeup4.mp4",
+        "cameras/corner.mp4",
+        "program.wav"
+      ],
+      "input_bytes": 146959877,
+      "paths": {
+        "en": "tasks/en/P07-0010",
+        "zh": "tasks/zh/P07-0010"
+      }
+    },
+    {
+      "task_id": "P07-0011",
+      "family": "P07",
+      "level": "L3",
+      "title_en": "Roundtable Meeting Multi-Camera Directing (Session 3)",
+      "title_zh": "圆桌会议多机位导播（场次 3）",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "cameras/closeup1.mp4",
+        "cameras/closeup2.mp4",
+        "cameras/closeup3.mp4",
+        "cameras/closeup4.mp4",
+        "cameras/corner.mp4",
+        "program.wav"
+      ],
+      "input_bytes": 174506475,
+      "paths": {
+        "en": "tasks/en/P07-0011",
+        "zh": "tasks/zh/P07-0011"
+      }
+    },
+    {
+      "task_id": "P07-0012",
+      "family": "P07",
+      "level": "L3",
+      "title_en": "Roundtable Meeting Multi-Camera Directing (Session 4)",
+      "title_zh": "圆桌会议多机位导播（场次 4）",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "cameras/closeup1.mp4",
+        "cameras/closeup2.mp4",
+        "cameras/closeup3.mp4",
+        "cameras/closeup4.mp4",
+        "program.wav"
+      ],
+      "input_bytes": 119371918,
+      "paths": {
+        "en": "tasks/en/P07-0012",
+        "zh": "tasks/zh/P07-0012"
+      }
+    },
+    {
+      "task_id": "P07-0013",
+      "family": "P07",
+      "level": "L3",
+      "title_en": "Cooking Demo Multi-Camera Directing: Scrambled Eggs",
+      "title_zh": "烹饪演示多机位导播：炒蛋",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "cameras/6510211.mp4",
+        "cameras/7151020.mp4",
+        "cameras/7151062.mp4",
+        "program.wav"
+      ],
+      "input_bytes": 75470662,
+      "paths": {
+        "en": "tasks/en/P07-0013",
+        "zh": "tasks/zh/P07-0013"
+      }
+    },
+    {
+      "task_id": "P07-0014",
+      "family": "P07",
+      "level": "L3",
+      "title_en": "Baking Demo Multi-Camera Directing: Brownie",
+      "title_zh": "烘焙演示多机位导播：布朗尼",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "cameras/6510211.mp4",
+        "cameras/7151020.mp4",
+        "cameras/7151062.mp4",
+        "program.wav"
+      ],
+      "input_bytes": 93413395,
+      "paths": {
+        "en": "tasks/en/P07-0014",
+        "zh": "tasks/zh/P07-0014"
+      }
+    },
+    {
+      "task_id": "P07-0015",
+      "family": "P07",
+      "level": "L3",
+      "title_en": "Cooking Demo Multi-Camera Directing: Salad",
+      "title_zh": "烹饪演示多机位导播：沙拉",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "cameras/6510211.mp4",
+        "cameras/7151020.mp4",
+        "cameras/7151062.mp4",
+        "program.wav"
+      ],
+      "input_bytes": 71086807,
+      "paths": {
+        "en": "tasks/en/P07-0015",
+        "zh": "tasks/zh/P07-0015"
+      }
+    },
+    {
+      "task_id": "P08-0001",
+      "family": "P08",
+      "level": "L3",
+      "title_en": "If I Had Wings To Fly",
+      "title_zh": "If I Had Wings To Fly",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "source.mp4"
+      ],
+      "input_bytes": 269955377,
+      "paths": {
+        "en": "tasks/en/P08-0001",
+        "zh": "tasks/zh/P08-0001"
+      }
+    },
+    {
+      "task_id": "P08-0002",
+      "family": "P08",
+      "level": "L3",
+      "title_en": "Tex Montana Will Survive!",
+      "title_zh": "Tex Montana Will Survive!",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "source.mp4"
+      ],
+      "input_bytes": 523422989,
+      "paths": {
+        "en": "tasks/en/P08-0002",
+        "zh": "tasks/zh/P08-0002"
+      }
+    },
+    {
+      "task_id": "P08-0003",
+      "family": "P08",
+      "level": "L3",
+      "title_en": "Struggle in Jerash",
+      "title_zh": "Struggle in Jerash",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "source.mp4"
+      ],
+      "input_bytes": 388044657,
+      "paths": {
+        "en": "tasks/en/P08-0003",
+        "zh": "tasks/zh/P08-0003"
+      }
+    },
+    {
+      "task_id": "P08-0004",
+      "family": "P08",
+      "level": "L3",
+      "title_en": "Valkaama Full-Length Feature",
+      "title_zh": "Valkaama 完整长片",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "source.mkv"
+      ],
+      "input_bytes": 1015623382,
+      "paths": {
+        "en": "tasks/en/P08-0004",
+        "zh": "tasks/zh/P08-0004"
+      }
+    },
+    {
+      "task_id": "P08-0005",
+      "family": "P08",
+      "level": "L3",
+      "title_en": "Strike",
+      "title_zh": "Strike",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "source.mp4"
+      ],
+      "input_bytes": 408162020,
+      "paths": {
+        "en": "tasks/en/P08-0005",
+        "zh": "tasks/zh/P08-0005"
+      }
+    },
+    {
+      "task_id": "P08-0006",
+      "family": "P08",
+      "level": "L3",
+      "title_en": "Cluny Brown",
+      "title_zh": "Cluny Brown",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "source.mp4"
+      ],
+      "input_bytes": 1626773353,
+      "paths": {
+        "en": "tasks/en/P08-0006",
+        "zh": "tasks/zh/P08-0006"
+      }
+    },
+    {
+      "task_id": "P08-0007",
+      "family": "P08",
+      "level": "L3",
+      "title_en": "Ulises",
+      "title_zh": "Ulises",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "source.mp4"
+      ],
+      "input_bytes": 3888170753,
+      "paths": {
+        "en": "tasks/en/P08-0007",
+        "zh": "tasks/zh/P08-0007"
+      }
+    },
+    {
+      "task_id": "P08-0008",
+      "family": "P08",
+      "level": "L3",
+      "title_en": "Solaris / Солярис",
+      "title_zh": "Solaris / Солярис",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "source.mp4"
+      ],
+      "input_bytes": 3244646962,
+      "paths": {
+        "en": "tasks/en/P08-0008",
+        "zh": "tasks/zh/P08-0008"
+      }
+    },
+    {
+      "task_id": "P08-0009",
+      "family": "P08",
+      "level": "L3",
+      "title_en": "Documentary Film on the Yongsan Massacre",
+      "title_zh": "龙山事件纪录片",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "source.mp4"
+      ],
+      "input_bytes": 309815001,
+      "paths": {
+        "en": "tasks/en/P08-0009",
+        "zh": "tasks/zh/P08-0009"
+      }
+    },
+    {
+      "task_id": "P08-0010",
+      "family": "P08",
+      "level": "L3",
+      "title_en": "Our Voices: From Windhoek to Washington — Oral History of Namibian Independence",
+      "title_zh": "我们的声音：从温得和克到华盛顿——纳米比亚独立口述历史",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "source.webm"
+      ],
+      "input_bytes": 543957661,
+      "paths": {
+        "en": "tasks/en/P08-0010",
+        "zh": "tasks/zh/P08-0010"
+      }
+    },
+    {
+      "task_id": "P08-0011",
+      "family": "P08",
+      "level": "L3",
+      "title_en": "Zeitgeist: Addendum",
+      "title_zh": "Zeitgeist: Addendum",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "source.mp4"
+      ],
+      "input_bytes": 763454201,
+      "paths": {
+        "en": "tasks/en/P08-0011",
+        "zh": "tasks/zh/P08-0011"
+      }
+    },
+    {
+      "task_id": "P08-0012",
+      "family": "P08",
+      "level": "L3",
+      "title_en": "Zeitgeist: Moving Forward",
+      "title_zh": "Zeitgeist: Moving Forward",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "source.mp4"
+      ],
+      "input_bytes": 1004072580,
+      "paths": {
+        "en": "tasks/en/P08-0012",
+        "zh": "tasks/zh/P08-0012"
+      }
+    },
+    {
+      "task_id": "P08-0013",
+      "family": "P08",
+      "level": "L3",
+      "title_en": "38C3: Infrastructure Review",
+      "title_zh": "38C3: Infrastructure Review",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "source.mp4"
+      ],
+      "input_bytes": 871976561,
+      "paths": {
+        "en": "tasks/en/P08-0013",
+        "zh": "tasks/zh/P08-0013"
+      }
+    },
+    {
+      "task_id": "P08-0014",
+      "family": "P08",
+      "level": "L3",
+      "title_en": "Five Pillars of Wikipedia, Editing Cheatsheet, and Notability (Day 1)",
+      "title_zh": "维基百科五大支柱、编辑指南与关注度（第一天）",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "source.webm"
+      ],
+      "input_bytes": 268977298,
+      "paths": {
+        "en": "tasks/en/P08-0014",
+        "zh": "tasks/zh/P08-0014"
+      }
+    },
+    {
+      "task_id": "P08-0015",
+      "family": "P08",
+      "level": "L3",
+      "title_en": "Tamil Heritage: Gnanalaya Krishnamurthy on AK Chettiar, 7th August 2010",
+      "title_zh": "Tamil Heritage: Gnanalaya Krishnamurthy on AK Chettiar, 7th August 2010",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "source.mp4"
+      ],
+      "input_bytes": 128955501,
+      "paths": {
+        "en": "tasks/en/P08-0015",
+        "zh": "tasks/zh/P08-0015"
+      }
+    },
+    {
+      "task_id": "P09-0001",
+      "family": "P09",
+      "level": "L3",
+      "title_en": "Causal inference in conservation policy: Evaluating the effects of Protected Areas on deforestation and well-being in the Peruvian Amazon",
+      "title_zh": "Causal inference in conservation policy: Evaluating the effects of Protected Areas on deforestation and well-being in the Peruvian Amazon",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "paper.pdf"
+      ],
+      "input_bytes": 2851965,
+      "paths": {
+        "en": "tasks/en/P09-0001",
+        "zh": "tasks/zh/P09-0001"
+      }
+    },
+    {
+      "task_id": "P09-0002",
+      "family": "P09",
+      "level": "L3",
+      "title_en": "Adult-sourced fecal microbiota transplantation ameliorates early-life antibiotic-induced intestinal immune stress in juvenile mice associated with the modulation of the TLR4/MyD88 signaling pathway",
+      "title_zh": "Adult-sourced fecal microbiota transplantation ameliorates early-life antibiotic-induced intestinal immune stress in juvenile mice associated with the modulation of the TLR4/MyD88 signaling pathway",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "paper.pdf"
+      ],
+      "input_bytes": 832986,
+      "paths": {
+        "en": "tasks/en/P09-0002",
+        "zh": "tasks/zh/P09-0002"
+      }
+    },
+    {
+      "task_id": "P09-0003",
+      "family": "P09",
+      "level": "L3",
+      "title_en": "Dynamics and optimal harvesting of a fractional predator–prey system with fear and anti-predator mechanisms",
+      "title_zh": "Dynamics and optimal harvesting of a fractional predator–prey system with fear and anti-predator mechanisms",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "paper.pdf"
+      ],
+      "input_bytes": 9950846,
+      "paths": {
+        "en": "tasks/en/P09-0003",
+        "zh": "tasks/zh/P09-0003"
+      }
+    },
+    {
+      "task_id": "P09-0004",
+      "family": "P09",
+      "level": "L3",
+      "title_en": "Soil aggregate stability and its influencing factors in Picea Schrenkiana var. Tianschanica forests of the Central Tianshan Mountains",
+      "title_zh": "Soil aggregate stability and its influencing factors in Picea Schrenkiana var. Tianschanica forests of the Central Tianshan Mountains",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "paper.pdf"
+      ],
+      "input_bytes": 1636089,
+      "paths": {
+        "en": "tasks/en/P09-0004",
+        "zh": "tasks/zh/P09-0004"
+      }
+    },
+    {
+      "task_id": "P09-0005",
+      "family": "P09",
+      "level": "L3",
+      "title_en": "Integrating MaxEnt and MaxNet for climate-resilient habitat restoration: Predicting the ecological niche of Eucalyptus tereticornis in semi-arid landscapes",
+      "title_zh": "Integrating MaxEnt and MaxNet for climate-resilient habitat restoration: Predicting the ecological niche of Eucalyptus tereticornis in semi-arid landscapes",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "paper.pdf"
+      ],
+      "input_bytes": 1404899,
+      "paths": {
+        "en": "tasks/en/P09-0005",
+        "zh": "tasks/zh/P09-0005"
+      }
+    },
+    {
+      "task_id": "P09-0006",
+      "family": "P09",
+      "level": "L3",
+      "title_en": "Optimized bilateral segmentation deep learning network for wild animal detection",
+      "title_zh": "Optimized bilateral segmentation deep learning network for wild animal detection",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "paper.pdf"
+      ],
+      "input_bytes": 3124643,
+      "paths": {
+        "en": "tasks/en/P09-0006",
+        "zh": "tasks/zh/P09-0006"
+      }
+    },
+    {
+      "task_id": "P09-0007",
+      "family": "P09",
+      "level": "L3",
+      "title_en": "Spatiotemporal evolution and coupling of “Forest–Cropland–Water” ecosystem vulnerability in the Yangtze River Economic Belt",
+      "title_zh": "Spatiotemporal evolution and coupling of “Forest–Cropland–Water” ecosystem vulnerability in the Yangtze River Economic Belt",
+      "has_bilingual_brief": false,
+      "input_files": [
+        "paper.pdf"
+      ],
+      "input_bytes": 3882417,
+      "paths": {
+        "en": "tasks/en/P09-0007",
+        "zh": "tasks/zh/P09-0007"
+      }
+    },
+    {
+      "task_id": "P09-0008",
+      "family": "P09",
+      "level": "L3",
+      "title_en": "Physical Product: Collapsible Commuter Tumbler / Commuters (Fictional Brand)",
+      "title_zh": "实物：可折叠通勤水杯／通勤人群（虚构品牌）",
+      "has_bilingual_brief": true,
+      "input_files": [
+        "brief.md",
+        "product/product-01.svg",
+        "product/product-02.svg"
+      ],
+      "input_bytes": 1794,
+      "paths": {
+        "en": "tasks/en/P09-0008",
+        "zh": "tasks/zh/P09-0008"
+      }
+    },
+    {
+      "task_id": "P09-0009",
+      "family": "P09",
+      "level": "L3",
+      "title_en": "Physical Product: Adjustable Desk Lamp / Students (Fictional Brand)",
+      "title_zh": "实物：桌面可调台灯／学生（虚构品牌）",
+      "has_bilingual_brief": true,
+      "input_files": [
+        "brief.md",
+        "product/product-01.svg",
+        "product/product-02.svg"
+      ],
+      "input_bytes": 1651,
+      "paths": {
+        "en": "tasks/en/P09-0009",
+        "zh": "tasks/zh/P09-0009"
+      }
+    },
+    {
+      "task_id": "P09-0010",
+      "family": "P09",
+      "level": "L3",
+      "title_en": "Physical Product: Modular Storage Box / Small-Apartment Families (Fictional Brand)",
+      "title_zh": "实物：模块化收纳盒／小户型家庭（虚构品牌）",
+      "has_bilingual_brief": true,
+      "input_files": [
+        "brief.md",
+        "product/product-01.svg",
+        "product/product-02.svg"
+      ],
+      "input_bytes": 1777,
+      "paths": {
+        "en": "tasks/en/P09-0010",
+        "zh": "tasks/zh/P09-0010"
+      }
+    },
+    {
+      "task_id": "P09-0011",
+      "family": "P09",
+      "level": "L3",
+      "title_en": "Physical Product: Lightweight Rain Poncho / Urban Cyclists (Fictional Brand)",
+      "title_zh": "实物：轻量雨披／城市骑行人群（虚构品牌）",
+      "has_bilingual_brief": true,
+      "input_files": [
+        "brief.md",
+        "product/product-01.svg",
+        "product/product-02.svg"
+      ],
+      "input_bytes": 1755,
+      "paths": {
+        "en": "tasks/en/P09-0011",
+        "zh": "tasks/zh/P09-0011"
+      }
+    },
+    {
+      "task_id": "P09-0012",
+      "family": "P09",
+      "level": "L3",
+      "title_en": "Physical Product: Portable Coffee Dripper / Outdoor Enthusiasts (Fictional Brand)",
+      "title_zh": "实物：便携咖啡滤杯／户外爱好者（虚构品牌）",
+      "has_bilingual_brief": true,
+      "input_files": [
+        "brief.md",
+        "product/product-01.svg",
+        "product/product-02.svg"
+      ],
+      "input_bytes": 1722,
+      "paths": {
+        "en": "tasks/en/P09-0012",
+        "zh": "tasks/zh/P09-0012"
+      }
+    },
+    {
+      "task_id": "P09-0013",
+      "family": "P09",
+      "level": "L3",
+      "title_en": "Service: Bike Repair Booking / Commuters (Fictional Brand)",
+      "title_zh": "服务：自行车维修预约／通勤者（虚构品牌）",
+      "has_bilingual_brief": true,
+      "input_files": [
+        "brief.md",
+        "product/service-step-01.svg",
+        "product/service-step-02.svg",
+        "product/service-step-03.svg",
+        "product/service-step-04.svg"
+      ],
+      "input_bytes": 3564,
+      "paths": {
+        "en": "tasks/en/P09-0013",
+        "zh": "tasks/zh/P09-0013"
+      }
+    },
+    {
+      "task_id": "P09-0014",
+      "family": "P09",
+      "level": "L3",
+      "title_en": "Service: Photo Organization Service / Family Users (Fictional Brand)",
+      "title_zh": "服务：照片整理服务／家庭用户（虚构品牌）",
+      "has_bilingual_brief": true,
+      "input_files": [
+        "brief.md",
+        "product/service-step-01.svg",
+        "product/service-step-02.svg",
+        "product/service-step-03.svg",
+        "product/service-step-04.svg"
+      ],
+      "input_bytes": 3720,
+      "paths": {
+        "en": "tasks/en/P09-0014",
+        "zh": "tasks/zh/P09-0014"
+      }
+    },
+    {
+      "task_id": "P09-0015",
+      "family": "P09",
+      "level": "L3",
+      "title_en": "Service: Community Gardening Course / Beginners (Fictional Brand)",
+      "title_zh": "服务：社区园艺课程／初学者（虚构品牌）",
+      "has_bilingual_brief": true,
+      "input_files": [
+        "brief.md",
+        "product/service-step-01.svg",
+        "product/service-step-02.svg",
+        "product/service-step-03.svg",
+        "product/service-step-04.svg"
+      ],
+      "input_bytes": 3630,
+      "paths": {
+        "en": "tasks/en/P09-0015",
+        "zh": "tasks/zh/P09-0015"
+      }
+    }
+  ]
+}

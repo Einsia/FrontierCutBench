@@ -1,0 +1,14 @@
+system,display_name,category,macro_9,weighted_225,L1_avg,L2_avg,L3_avg,token_coverage_tasks,mean_total_tokens_per_task,median_total_tokens_per_task,sum_total_tokens_all_tasks,mean_input_tokens,mean_cached_input_tokens,mean_uncached_input_tokens,mean_output_tokens,mean_uncached_plus_output,cache_hit_rate,mean_duration_s,is_pareto_total_tokens,is_pareto_uncached_plus_output,is_pareto_output_tokens
+manus,Manus 2.0,commercial_agent,56.82,56.88,48.71,65.26,56.48,0,,,,,,,,,,,False,False,False
+gpt-6.3-astra,GPT-6.3-astra,cli_agent,56.79,57.25,51.94,63.94,54.49,225,6446706.0,6280370,1450508860,6417088.3,5549830.8,867257.5,29617.7,896875.2,0.8649,1879.1,True,True,True
+gemini-4-neon,Gemini 4 Neon,cli_agent,55.87,56.23,49.57,63.98,54.06,225,11803256.0,8442928,2655732608,11660210.7,11120622.2,539588.5,143045.3,682633.8,0.9537,3428.1,False,True,False
+gpt-6.2-astra,GPT-6.2-astra,cli_agent,48.41,47.46,39.99,52.09,53.14,225,4419691.9,2834985,994430675,4396061.7,3717546.8,678515.0,23630.2,702145.1,0.8457,1801.1,True,False,True
+opus,Claude Opus 5.5,cli_agent,47.14,46.49,35.42,55.62,50.37,225,6091296.8,4126057,1370541791,6037886.6,5858119.7,179766.8,53410.3,233177.1,0.9702,3217.7,False,True,False
+gpt-6.2-sol,GPT-6.2-sol,cli_agent,46.92,45.57,35.8,51.3,53.67,225,5116071.3,3647021,1151116038,5086561.1,4276241.2,810319.9,29510.1,839830.1,0.8407,1648.6,False,False,False
+glm,GLM-5.4,cli_agent,40.49,39.49,27.97,48.01,45.48,225,18431036.4,14796606,4146983193,18261543.4,17137759.6,1123783.8,169493.0,1293276.8,0.9385,8745.3,False,False,False
+kimi,Kimi-K3.1-Pro,cli_agent,40.45,39.24,28.78,46.1,46.47,225,9204277.2,6991573,2070962368,9135941.7,8754448.2,381493.5,68335.5,449829.0,0.9582,4448.2,False,False,False
+qwen,Qwen4-Max,cli_agent,39.57,38.61,26.75,47.61,44.34,149,14436266.3,10774574,2151003680,14309677.2,13943592.4,366084.8,126589.1,492673.9,0.9744,5535.2,False,False,False
+deepseek,DeepSeek-v4.1-Flash,cli_agent,38.24,36.92,25.42,44.45,44.86,225,27829686.8,24247685,6261679538,27657350.4,27168748.1,488602.4,172336.4,660938.7,0.9823,5699.3,False,False,False
+hunyuan,Hunyuan-4,cli_agent,32.69,31.84,18.56,42.58,36.92,224,15104764.2,13584378.0,3383467179,14807443.8,14492584.3,314859.5,297320.4,612179.9,0.9787,10890.1,False,False,False
+chatcut,ChatCut,commercial_agent,32.48,31.49,16.88,43.15,37.41,0,,,,,,,,,,,False,False,False
+capcut,CapCut EditPilot,commercial_nle,4.03,2.87,1.35,0.88,9.87,0,,,,,,,,,,,False,False,False

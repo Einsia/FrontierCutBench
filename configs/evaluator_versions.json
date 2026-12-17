@@ -1,0 +1,70 @@
+{
+  "benchmark": "FrontierCutBench",
+  "release_version": "1.0.0",
+  "task_count": 225,
+  "languages": [
+    "en",
+    "zh"
+  ],
+  "vlm_judge": {
+    "model": "gemini-4-neon",
+    "thinking_level": "MEDIUM",
+    "blinded": true
+  },
+  "families": {
+    "P01": {
+      "level": "L1",
+      "tasks": 30,
+      "rule_version": "p01-v1.0-mvp-aligned",
+      "type": "programmatic"
+    },
+    "P02": {
+      "level": "L1",
+      "tasks": 30,
+      "rule_version": "p02-mvp-exact-v1",
+      "type": "programmatic"
+    },
+    "P03": {
+      "level": "L1",
+      "tasks": 30,
+      "rule_version": "p03-mvp-mixed-v1",
+      "type": "programmatic"
+    },
+    "P04": {
+      "level": "L2",
+      "tasks": 30,
+      "rule_version": "p04-neon-mvp-perceptual-v4-8020",
+      "type": "hybrid_programmatic_vlm"
+    },
+    "P05": {
+      "level": "L2",
+      "tasks": 30,
+      "rule_version": "p05-neon-v1",
+      "type": "hybrid_programmatic_vlm"
+    },
+    "P06": {
+      "level": "L2",
+      "tasks": 30,
+      "rule_version": "p06-neon-v2",
+      "type": "hybrid_programmatic_vlm"
+    },
+    "P07": {
+      "level": "L3",
+      "tasks": 15,
+      "rule_version": "p07-neon-v3",
+      "type": "programmatic_gate_plus_vlm_rubric"
+    },
+    "P08": {
+      "level": "L3",
+      "tasks": 15,
+      "rule_version": "p08-neon-v3",
+      "type": "vlm_blind_rubric"
+    },
+    "P09": {
+      "level": "L3",
+      "tasks": 15,
+      "rule_version": "p09-neon-v1.4",
+      "type": "vlm_rubric_plus_readability"
+    }
+  }
+}
