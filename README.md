@@ -1,8 +1,8 @@
 # FrontierCutBench: Benchmarking AI Agents for Professional Video Editing and Creation
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Paper-Coming%20Soon-B31B1B?style=flat-square" alt="Paper Coming Soon" />
-  <a href="https://lab.einsia.ai/frontiercutbench"><img src="https://img.shields.io/badge/Project%20Page-Website-315F85?style=flat-square" alt="Project Page" /></a>
+  <a href="https://arxiv.org/abs/2612.29424"><img src="https://img.shields.io/badge/arXiv-2612.29424-B31B1B?style=flat-square" alt="arXiv:2612.29424" /></a>
+  <a href="https://lab.einsia.ai/frontiercutbench/"><img src="https://img.shields.io/badge/Project%20Page-Website-315F85?style=flat-square" alt="Project Page" /></a>
   <a href="https://github.com/Einsia/FrontierCutBench"><img src="https://img.shields.io/badge/GitHub-Code-181717?style=flat-square&logo=github" alt="GitHub Code" /></a>
   <a href="https://huggingface.co/datasets/Einsia/FrontierCutBench"><img src="https://img.shields.io/badge/Hugging%20Face-Dataset-FFD21E?style=flat-square&logo=huggingface" alt="Hugging Face Dataset" /></a>
 </p>
